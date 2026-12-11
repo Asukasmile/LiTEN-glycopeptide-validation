@@ -1,0 +1,49 @@
+{
+  "solute": "Ac-Asn(βGlcNAc)-Ala-Thr-NHMe",
+  "force_field": "CHARMM36m protein / CHARMM36 carbohydrate",
+  "patch": "NGLB",
+  "water_model": "CHARMM-modified TIP3P",
+  "added_salt_molar": 0.0,
+  "source": "MacKerell Lab CHARMM36 July 2024 (toppar_c36_jul24.tgz)",
+  "parameter_sha256": {
+    "top_all36_prot.rtf": "671b23bbffd9fb746ff3ce2b595b3d1fb4450923395f47ed7e2f65e6c8943199",
+    "par_all36m_prot.prm": "a1209a63aadbe00beb59566e533cdfa16956707ae6ef589bde0f1b8fca125984",
+    "top_all36_carb.rtf": "41749e71731d46d479b041ba8a0877477bb0e46e4264ea25fbee73299eb19a59",
+    "par_all36_carb.prm": "9acd5f1d887afaf5e2cdc0e420440ab912cc2b584f787120d6845dd077d58ee6",
+    "toppar_all36_carb_glycopeptide.str": "5a605c266d66a456c5f1a730c36f3db4988a3dd8178b54f40d0db7c7b376efe9",
+    "toppar_water_ions.str": "12f5e384830c98cb8268e6d4ee5430b6fca42c906fad66e2a4187cbc0882d3a4"
+  },
+  "seed": 2026,
+  "solute_atoms": 77,
+  "waters": 600,
+  "atoms": 1877,
+  "net_charge_e": 1.1102230246251565e-16,
+  "box_nm": [
+    2.750259997928448,
+    2.750259997928448,
+    2.750259997928448
+  ],
+  "phi_atom_indices": [
+    53,
+    49,
+    15,
+    13
+  ],
+  "psi_atom_indices": [
+    49,
+    15,
+    13,
+    10
+  ],
+  "sugar_ring_atom_indices": [
+    53,
+    49,
+    54,
+    64,
+    68,
+    51
+  ],
+  "seed_phi_deg": -74.99981049565602,
+  "seed_psi_deg": 20.000088073381043,
+  "formula": "C22H38N6O11"
+}

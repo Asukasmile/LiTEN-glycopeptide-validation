@@ -1,0 +1,143 @@
+{
+  "split": "test",
+  "group_smiles": {
+    "test_group_01": "COC(=O)[C@@H](NC(C)=O)[C@@H](C)O[C@H]1O[C@@H](C)[C@@H](O)[C@@H](O)[C@@H]1O",
+    "test_group_02": "COC(=O)[C@@H](NC(C)=O)[C@@H](C)O[C@H]1O[C@H](C)[C@H](O)C[C@H]1O",
+    "test_group_03": "COC(=O)[C@H](CC(=O)NC[C@@]1(O)O[C@H](CO)[C@@H](O)[C@@H]1O)NC(C)=O",
+    "test_group_04": "COC(=O)[C@H](CC(=O)N[C@H]1O[C@@H](C)[C@@H](O)[C@@H](O)[C@@H]1O)NC(C)=O",
+    "test_group_05": "COC(=O)[C@H](CC(=O)N[C@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)NC(C)=O",
+    "test_group_06": "COC(=O)[C@H](CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O)NC(C)=O",
+    "test_group_07": "COC(=O)[C@H](CO[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1NC(C)=O)NC(C)=O",
+    "test_group_08": "COC(=O)[C@H](CO[C@H]1O[C@H](CO)[C@@H](O)[C@@H](O)[C@H]1O)NC(C)=O"
+  },
+  "chemical_identity_audit": "pending",
+  "pretrained": {
+    "groups": [
+      {
+        "group": "test_group_01",
+        "conformations": 100,
+        "energy_offset_kcal_mol": 724.6018009964346,
+        "centered_energy_mae_kcal_mol": 0.5025717881196103,
+        "force_component_mae_kcal_mol_A": 1.8723305099611112
+      },
+      {
+        "group": "test_group_02",
+        "conformations": 100,
+        "energy_offset_kcal_mol": 684.434222239855,
+        "centered_energy_mae_kcal_mol": 0.368116996500655,
+        "force_component_mae_kcal_mol_A": 1.8059610427261668
+      },
+      {
+        "group": "test_group_03",
+        "conformations": 100,
+        "energy_offset_kcal_mol": 769.6770847331115,
+        "centered_energy_mae_kcal_mol": 0.6882826381390614,
+        "force_component_mae_kcal_mol_A": 2.0029479254592837
+      },
+      {
+        "group": "test_group_04",
+        "conformations": 100,
+        "energy_offset_kcal_mol": 728.3801366182424,
+        "centered_energy_mae_kcal_mol": 0.5117949402929228,
+        "force_component_mae_kcal_mol_A": 1.8326805614036963
+      },
+      {
+        "group": "test_group_05",
+        "conformations": 200,
+        "energy_offset_kcal_mol": 768.8625544845015,
+        "centered_energy_mae_kcal_mol": 0.621634292552979,
+        "force_component_mae_kcal_mol_A": 1.9374786670408333
+      },
+      {
+        "group": "test_group_06",
+        "conformations": 200,
+        "energy_offset_kcal_mol": 664.1263890184141,
+        "centered_energy_mae_kcal_mol": 0.4194643169506263,
+        "force_component_mae_kcal_mol_A": 1.9896315903570678
+      },
+      {
+        "group": "test_group_07",
+        "conformations": 100,
+        "energy_offset_kcal_mol": 799.896839776211,
+        "centered_energy_mae_kcal_mol": 0.5758720299986652,
+        "force_component_mae_kcal_mol_A": 1.9539197565458601
+      },
+      {
+        "group": "test_group_08",
+        "conformations": 200,
+        "energy_offset_kcal_mol": 734.9212377909597,
+        "centered_energy_mae_kcal_mol": 0.5129726097168755,
+        "force_component_mae_kcal_mol_A": 1.9732238987136481
+      }
+    ],
+    "summary": {
+      "centered_energy_mae_kcal_mol": 0.5231618937719887,
+      "force_component_mae_kcal_mol_A": 1.932375285439636
+    }
+  },
+  "best_epoch": 5,
+  "fine_tuned": {
+    "groups": [
+      {
+        "group": "test_group_01",
+        "conformations": 100,
+        "energy_offset_kcal_mol": -1.7125129090143394,
+        "centered_energy_mae_kcal_mol": 0.32643627201847647,
+        "force_component_mae_kcal_mol_A": 0.19462426202802705
+      },
+      {
+        "group": "test_group_02",
+        "conformations": 100,
+        "energy_offset_kcal_mol": -2.786891646151371,
+        "centered_energy_mae_kcal_mol": 0.2851009669130447,
+        "force_component_mae_kcal_mol_A": 0.16999276528299628
+      },
+      {
+        "group": "test_group_03",
+        "conformations": 100,
+        "energy_offset_kcal_mol": -0.9557799636029052,
+        "centered_energy_mae_kcal_mol": 0.4786334832457901,
+        "force_component_mae_kcal_mol_A": 0.3093298696518055
+      },
+      {
+        "group": "test_group_04",
+        "conformations": 100,
+        "energy_offset_kcal_mol": -2.0141683927934646,
+        "centered_energy_mae_kcal_mol": 0.3484283314018936,
+        "force_component_mae_kcal_mol_A": 0.20019751698260427
+      },
+      {
+        "group": "test_group_05",
+        "conformations": 200,
+        "energy_offset_kcal_mol": -2.175265359397154,
+        "centered_energy_mae_kcal_mol": 0.3153325231864099,
+        "force_component_mae_kcal_mol_A": 0.20462159393897889
+      },
+      {
+        "group": "test_group_06",
+        "conformations": 200,
+        "energy_offset_kcal_mol": 0.5482605024386406,
+        "centered_energy_mae_kcal_mol": 0.3369361952248697,
+        "force_component_mae_kcal_mol_A": 0.20212042362096513
+      },
+      {
+        "group": "test_group_07",
+        "conformations": 100,
+        "energy_offset_kcal_mol": -7.271413006757622,
+        "centered_energy_mae_kcal_mol": 0.43741271949293903,
+        "force_component_mae_kcal_mol_A": 0.226494191363533
+      },
+      {
+        "group": "test_group_08",
+        "conformations": 200,
+        "energy_offset_kcal_mol": -1.0247950183905887,
+        "centered_energy_mae_kcal_mol": 0.3587429776868711,
+        "force_component_mae_kcal_mol_A": 0.2049555562078808
+      }
+    ],
+    "summary": {
+      "centered_energy_mae_kcal_mol": 0.3543668332062224,
+      "force_component_mae_kcal_mol_A": 0.21193981160293918
+    }
+  }
+}

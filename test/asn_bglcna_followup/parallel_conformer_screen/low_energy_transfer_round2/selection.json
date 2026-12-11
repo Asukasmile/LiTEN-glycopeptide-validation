@@ -1,0 +1,30 @@
+{
+  "matched_angle_tolerances_deg": {
+    "phi": 5,
+    "psi": 8,
+    "asn_chi2": 10,
+    "asn_backbone_phi": 12,
+    "asn_backbone_psi": 12
+  },
+  "phi_region_deg": [
+    -75,
+    -45
+  ],
+  "source_time_lower_bound_ps": 10000,
+  "minimum_same_replica_separation_ps": 500,
+  "nearest_neighbors_per_rotamer": 4,
+  "candidate_pairs": 164,
+  "unique_frames_scored": 195,
+  "score_selected_candidate_counts": {
+    "both_models_small_gap_same_order": 7,
+    "opposite_order": 6
+  },
+  "delta_definition": "gauche_minus minus trans",
+  "prior_unbiased_frames_excluded": "/home/jiangxin_cluster/github/LiTEN-FF/test/asn_bglcna_followup/parallel_conformer_screen/unbiased_20ns/glycopeptide_qm_candidates.csv",
+  "models": {
+    "pretrained": "/home/jiangxin_cluster/github/LiTEN-FF/checkpoints/LiTEN_SPICE.model",
+    "pair_relative": "/home/jiangxin_cluster/github/LiTEN-FF/test/qcell_pair_relative/best.pt"
+  },
+  "selection_note": "Selected using model predictions, so this is an enriched diagnostic set.",
+  "coordinates_sha256": "e59a57430ca34f23123a815bcd76d15de1210eb015ad23fcf28c668bd240a1bd"
+}

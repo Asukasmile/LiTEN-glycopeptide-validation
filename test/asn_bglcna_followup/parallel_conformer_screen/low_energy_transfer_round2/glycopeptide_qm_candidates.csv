@@ -1,0 +1,9 @@
+frame_id,pair,chi1_state,dcd_path,dcd_frame_zero_based,replica,time_ps,phi,psi,asn_chi1,asn_chi2,asn_backbone_phi,asn_backbone_psi
+pair7_lower,7,trans,glycopeptide_baseline/replicas_20ns/replica_02/block_12650_12700_ps/trajectory.dcd,0,replica_02,12655,-51.39414,-2.3391945,-172.46503,-79.78364,-62.84739,147.44724
+pair7_higher,7,gauche,glycopeptide_baseline/replicas_20ns/replica_01/block_10350_10400_ps/trajectory.dcd,2,replica_01,10365,-46.72197,-8.45235,-47.406204,-70.19687,-70.898254,143.33223
+pair8_lower,8,trans,glycopeptide_baseline/replicas_20ns/replica_03/block_12850_12900_ps/trajectory.dcd,8,replica_03,12895,-73.129,-2.936211,-168.15767,-22.437,-88.935684,132.87169
+pair8_higher,8,gauche,glycopeptide_baseline/replicas_20ns/replica_03/block_12100_12150_ps/trajectory.dcd,2,replica_03,12115,-71.031746,-10.039541,-48.34439,-13.60518,-98.04999,132.12584
+pair9_lower,9,trans,glycopeptide_baseline/replicas_20ns/replica_03/block_17500_17550_ps/trajectory.dcd,6,replica_03,17535,-70.79976,1.8133615,-155.95953,-2.2008557,-85.099495,146.2817
+pair9_higher,9,gauche,glycopeptide_baseline/replicas_20ns/replica_01/block_16950_17000_ps/trajectory.dcd,3,replica_01,16970,-73.74514,5.6157594,-57.295208,-3.0690334,-76.79316,149.2758
+pair10_lower,10,trans,glycopeptide_baseline/replicas_20ns/replica_03/block_14050_14100_ps/trajectory.dcd,3,replica_03,14070,-70.5492,-5.2007065,-152.35773,2.105683,50.980625,63.290443
+pair10_higher,10,gauche,glycopeptide_baseline/replicas_20ns/replica_03/block_19400_19450_ps/trajectory.dcd,0,replica_03,19405,-68.84326,-5.3870893,-63.311466,-7.303561,42.053146,71.37795

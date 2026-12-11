@@ -1,0 +1,3 @@
+pair,lower_frame,higher_frame,pretrained_lower_hartree,pretrained_higher_hartree,pretrained_delta_higher_minus_lower_kcal_mol,pair_relative_lower_hartree,pair_relative_higher_hartree,pair_relative_delta_higher_minus_lower_kcal_mol
+11,pair11_lower,pair11_higher,-12.44542121887207,-12.451441764831543,-3.7779496282215117,-14.401962280273438,-14.413013458251953,-6.934718880378723
+12,pair12_lower,pair12_higher,-12.474649429321289,-12.401176452636719,46.10498895254898,-14.432126998901367,-14.38349437713623,30.51743090308189

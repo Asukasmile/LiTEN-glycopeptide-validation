@@ -1,0 +1,4 @@
+pair,delta_definition,model,dft_gap_kcal_mol,model_gap_kcal_mol,signed_error_kcal_mol,absolute_error_kcal_mol,ordering_agrees
+12,higher chi2 (CHARMM snapshot) minus lower chi2 (hybrid snapshot),charmm_gas,45.56611134246966,-28.17707637087218,-73.74318771334184,73.74318771334184,False
+12,higher chi2 (CHARMM snapshot) minus lower chi2 (hybrid snapshot),pretrained_smoothed,45.56611134246966,46.10498895254841,0.5388776100787496,0.5388776100787496,True
+12,higher chi2 (CHARMM snapshot) minus lower chi2 (hybrid snapshot),pair_relative,45.56611134246966,30.51743090308264,-15.04868043938702,15.04868043938702,True

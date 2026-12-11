@@ -1,0 +1,7 @@
+frame_id,pair,chi1_branch,source_window,production_ps,dcd_path,dcd_frame_zero_based,matched_backbone_rmsd_A,phi_deg,psi_deg,chi1_deg,chi2_deg
+pair1_lower,1,lower,chi2_m005_negative,50,glycopeptide_baseline/umbrella_chi2_pilot/chi2_m005_negative/block_0000_0050_ps/trajectory.dcd,9,0.5612016112329408,3.557037060089984,0.3512975637866791,-131.84446482641144,-12.7450832775897
+pair1_higher,1,higher,chi2_m025_negative,150,glycopeptide_baseline/umbrella_chi2_pilot/chi2_m025_negative/block_0100_0150_ps/trajectory.dcd,9,0.5612016112329408,3.980901396884225,0.4332536774599869,-104.62467225214658,-14.963435523687421
+pair2_lower,2,lower,chi2_m025_negative,35,glycopeptide_baseline/umbrella_chi2_pilot/chi2_m025_negative/block_0000_0050_ps/trajectory.dcd,6,1.049450616683772,-4.440564801130479,-8.62802668358946,-128.85333400750986,-2.941427255846512
+pair2_higher,2,higher,chi2_m005_negative,110,glycopeptide_baseline/umbrella_chi2_pilot/chi2_m005_negative/block_0100_0150_ps/trajectory.dcd,1,1.049450616683772,-3.564846249978632,-4.298067710442524,-95.1536071811163,-3.5679299303969803
+pair3_lower,3,lower,chi2_m005_positive,70,glycopeptide_baseline/umbrella_chi2_pilot/chi2_m005_positive/block_0050_0100_ps/trajectory.dcd,3,0.5292423247948171,-9.065740710335595,1.8784618828146755,-137.66277389065596,5.419003708166208
+pair3_higher,3,higher,chi2_m005_positive,85,glycopeptide_baseline/umbrella_chi2_pilot/chi2_m005_positive/block_0050_0100_ps/trajectory.dcd,6,0.5292423247948171,-8.439311080031732,-1.5091638317389555,-103.67855052809227,-3.220209008648927

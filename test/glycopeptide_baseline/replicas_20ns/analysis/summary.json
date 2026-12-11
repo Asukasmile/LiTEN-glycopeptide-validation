@@ -1,0 +1,345 @@
+{
+  "default_discard_ps": 500,
+  "phi_cores_deg": [
+    -25,
+    25
+  ],
+  "torsions_atom_indices_zero_based": {
+    "phi": [
+      53,
+      49,
+      15,
+      13
+    ],
+    "psi": [
+      49,
+      15,
+      13,
+      10
+    ],
+    "asn_chi1": [
+      6,
+      8,
+      10,
+      13
+    ],
+    "asn_chi2": [
+      8,
+      10,
+      13,
+      14
+    ],
+    "asn_backbone_phi": [
+      4,
+      6,
+      8,
+      17
+    ],
+    "asn_backbone_psi": [
+      6,
+      8,
+      17,
+      19
+    ]
+  },
+  "trace_and_dcd_intervals_ps": [
+    1,
+    5
+  ],
+  "replicas": {
+    "replica_01": {
+      "production_start": {
+        "phi_deg": -65.86911037626534,
+        "psi_deg": -0.020446195490808117,
+        "C1_ND2_A": 1.4190425631832122,
+        "potential_kj_mol": -24815.623586098183,
+        "box_volume_nm3": 18.56401631149646
+      },
+      "duration_ps": 20000,
+      "dcd_frames": 4000,
+      "core_exchange_ps_by_threshold_deg": {
+        "15": [],
+        "25": [],
+        "35": []
+      },
+      "burn_in_sensitivity": {
+        "0": {
+          "samples_1ps": 20000,
+          "phi_deg_q05_q50_q95": [
+            -83.81973167462618,
+            -67.32162335829541,
+            -51.16184571570836
+          ],
+          "psi_deg_q05_q50_q95": [
+            -17.230554371628056,
+            -0.35878912063909746,
+            16.16802090566871
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 0.9998,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 19996,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 0.2415,
+          "asn_chi1_fraction_gauche_minus": 0.7585,
+          "link_length_A_q05_q50_q95": [
+            1.3828344624495252,
+            1.4313737934788549,
+            1.4813408287320216
+          ]
+        },
+        "500": {
+          "samples_1ps": 19500,
+          "phi_deg_q05_q50_q95": [
+            -83.87387761461382,
+            -67.31375747084167,
+            -51.13153174164024
+          ],
+          "psi_deg_q05_q50_q95": [
+            -17.11512712392825,
+            -0.38247185303623277,
+            16.20781407090868
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 0.9997948717948718,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 19496,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 0.22205128205128205,
+          "asn_chi1_fraction_gauche_minus": 0.7779487179487179,
+          "link_length_A_q05_q50_q95": [
+            1.3828344624495252,
+            1.4313526120673665,
+            1.4814230242110746
+          ]
+        },
+        "1000": {
+          "samples_1ps": 19000,
+          "phi_deg_q05_q50_q95": [
+            -83.87387761461382,
+            -67.27331766296253,
+            -51.095820935784985
+          ],
+          "psi_deg_q05_q50_q95": [
+            -17.102752819942875,
+            -0.37682547170294645,
+            16.225370025566466
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 0.9997894736842106,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 18996,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 0.20157894736842105,
+          "asn_chi1_fraction_gauche_minus": 0.7984210526315789,
+          "link_length_A_q05_q50_q95": [
+            1.3828344624495252,
+            1.4313486160321862,
+            1.4813283380475604
+          ]
+        }
+      }
+    },
+    "replica_02": {
+      "production_start": {
+        "phi_deg": -102.39134121966731,
+        "psi_deg": 1.45922463091094,
+        "C1_ND2_A": 1.437673866002986,
+        "potential_kj_mol": -24804.10166101952,
+        "box_volume_nm3": 18.551635919188936
+      },
+      "duration_ps": 20000,
+      "dcd_frames": 4000,
+      "core_exchange_ps_by_threshold_deg": {
+        "15": [],
+        "25": [],
+        "35": []
+      },
+      "burn_in_sensitivity": {
+        "0": {
+          "samples_1ps": 20000,
+          "phi_deg_q05_q50_q95": [
+            -88.3091174452447,
+            -69.2757825775258,
+            -53.01634587111722
+          ],
+          "psi_deg_q05_q50_q95": [
+            -18.558528008473598,
+            -1.6581854781605312,
+            15.399116836722621
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 20000,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 1.0,
+          "asn_chi1_fraction_gauche_minus": 0.0,
+          "link_length_A_q05_q50_q95": [
+            1.3824118547052533,
+            1.4320757911687643,
+            1.4816023954010349
+          ]
+        },
+        "500": {
+          "samples_1ps": 19500,
+          "phi_deg_q05_q50_q95": [
+            -88.1577942848162,
+            -69.21114183781523,
+            -52.9922600632536
+          ],
+          "psi_deg_q05_q50_q95": [
+            -18.549851789299133,
+            -1.6318038841838842,
+            15.413018563514965
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 19500,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 1.0,
+          "asn_chi1_fraction_gauche_minus": 0.0,
+          "link_length_A_q05_q50_q95": [
+            1.3824151523098978,
+            1.4320992374980541,
+            1.4814654071389808
+          ]
+        },
+        "1000": {
+          "samples_1ps": 19000,
+          "phi_deg_q05_q50_q95": [
+            -87.84905138491001,
+            -69.10920843360459,
+            -53.01090341860968
+          ],
+          "psi_deg_q05_q50_q95": [
+            -18.474595918102324,
+            -1.6168668647019158,
+            15.388363366299592
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 19000,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 1.0,
+          "asn_chi1_fraction_gauche_minus": 0.0,
+          "link_length_A_q05_q50_q95": [
+            1.3824892379163756,
+            1.4320867133340904,
+            1.4815534318847512
+          ]
+        }
+      }
+    },
+    "replica_03": {
+      "production_start": {
+        "phi_deg": 48.952496823372634,
+        "psi_deg": 17.5647809907473,
+        "C1_ND2_A": 1.4266214654482523,
+        "potential_kj_mol": -24972.108381774935,
+        "box_volume_nm3": 18.19628818928659
+      },
+      "duration_ps": 20000,
+      "dcd_frames": 4000,
+      "core_exchange_ps_by_threshold_deg": {
+        "15": [
+          6854
+        ],
+        "25": [
+          6854
+        ],
+        "35": [
+          6854
+        ]
+      },
+      "burn_in_sensitivity": {
+        "0": {
+          "samples_1ps": 20000,
+          "phi_deg_q05_q50_q95": [
+            -82.55688540174422,
+            -61.09878869195872,
+            61.06664681145472
+          ],
+          "psi_deg_q05_q50_q95": [
+            -20.27387756707713,
+            -2.140583302722156,
+            15.505008148092614
+          ],
+          "phi_fraction_below_zero": 0.6575,
+          "phi_fraction_in_negative_core": 0.6573,
+          "phi_fraction_in_positive_core": 0.33745,
+          "phi_samples_in_negative_core": 13146,
+          "phi_samples_in_positive_core": 6749,
+          "phi_sign_changes": 7,
+          "asn_chi1_fraction_trans": 0.26725,
+          "asn_chi1_fraction_gauche_minus": 0.73275,
+          "link_length_A_q05_q50_q95": [
+            1.383690103715829,
+            1.4330436904833739,
+            1.4831878476987723
+          ]
+        },
+        "500": {
+          "samples_1ps": 19500,
+          "phi_deg_q05_q50_q95": [
+            -82.73370543019001,
+            -61.658338147386004,
+            60.27516994695753
+          ],
+          "psi_deg_q05_q50_q95": [
+            -20.215059010087117,
+            -2.1159481198511054,
+            15.505008148092614
+          ],
+          "phi_fraction_below_zero": 0.6743589743589744,
+          "phi_fraction_in_negative_core": 0.6741538461538461,
+          "phi_fraction_in_positive_core": 0.32071794871794873,
+          "phi_samples_in_negative_core": 13146,
+          "phi_samples_in_positive_core": 6254,
+          "phi_sign_changes": 7,
+          "asn_chi1_fraction_trans": 0.26205128205128203,
+          "asn_chi1_fraction_gauche_minus": 0.737948717948718,
+          "link_length_A_q05_q50_q95": [
+            1.3834857017438789,
+            1.4329834762377613,
+            1.483073171347458
+          ]
+        },
+        "1000": {
+          "samples_1ps": 19000,
+          "phi_deg_q05_q50_q95": [
+            -82.8680542495055,
+            -62.165658693814486,
+            59.92935239005072
+          ],
+          "psi_deg_q05_q50_q95": [
+            -20.12645796767353,
+            -2.0652492458037877,
+            15.505008148092614
+          ],
+          "phi_fraction_below_zero": 0.6921052631578948,
+          "phi_fraction_in_negative_core": 0.6918947368421052,
+          "phi_fraction_in_positive_core": 0.30294736842105263,
+          "phi_samples_in_negative_core": 13146,
+          "phi_samples_in_positive_core": 5756,
+          "phi_sign_changes": 7,
+          "asn_chi1_fraction_trans": 0.26894736842105266,
+          "asn_chi1_fraction_gauche_minus": 0.7310526315789474,
+          "link_length_A_q05_q50_q95": [
+            1.3833466561044556,
+            1.4328772603693718,
+            1.4830060405463912
+          ]
+        }
+      }
+    }
+  }
+}

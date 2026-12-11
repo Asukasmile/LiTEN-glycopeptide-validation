@@ -1,0 +1,10 @@
+{
+  "output": "qcell_pair_control",
+  "relative_weight": 0.0,
+  "force_weight": 10.0,
+  "epochs": 5,
+  "lr": 1e-05,
+  "split": "qcell_run_01/split.json",
+  "data": "/home/jiangxin_cluster/github/LiTEN/test/qcell_sugars.h5",
+  "smoke": false
+}

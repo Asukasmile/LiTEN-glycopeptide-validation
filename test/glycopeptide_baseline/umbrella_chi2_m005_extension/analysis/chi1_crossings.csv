@@ -1,0 +1,13 @@
+origin,lower_core_max_deg,higher_core_min_deg,required_consecutive_samples,lower_to_higher,higher_to_lower,completed_round_trips,confirmation_times_ps
+negative,-120,-110,5,2,1,1,162:higher;169:lower;203:higher
+negative,-120,-110,10,1,0,0,208:higher
+negative,-125,-105,5,2,1,1,163:higher;179:lower;203:higher
+negative,-125,-105,10,1,0,0,208:higher
+negative,-130,-100,5,1,0,0,204:higher
+negative,-130,-100,10,1,0,0,254:higher
+positive,-120,-110,5,2,2,2,244:lower;348:higher;356:lower;379:higher
+positive,-120,-110,10,1,1,1,299:lower;421:higher
+positive,-125,-105,5,1,1,1,244:lower;379:higher
+positive,-125,-105,10,1,1,1,313:lower;428:higher
+positive,-130,-100,5,1,1,1,244:lower;379:higher
+positive,-130,-100,10,1,1,1,316:lower;496:higher

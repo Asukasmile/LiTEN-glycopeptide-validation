@@ -1,0 +1,14 @@
+{
+  "frames": [
+    "pair2_lower",
+    "pair2_higher"
+  ],
+  "source_xyz": "/home/jiangxin_cluster/github/LiTEN-FF/test/asn_bglcna_followup/parallel_conformer_screen/glycopeptide_qm_candidates.xyz",
+  "source_sha256": "811b670f1440ba7c33392deec591252632dca0fc6a1075ab82f29dbea093a1b2",
+  "basis": "def2-svp",
+  "threads_per_job": 8,
+  "pyscf_memory_mb_per_job": 4096,
+  "method": "PBE0-D3(BJ)/def2-SVP (density fitting, pairwise D3, gas phase, fixed geometry)",
+  "uid": 12051,
+  "submitted_utc": "2026-12-05T08:10:59.030812+00:00"
+}

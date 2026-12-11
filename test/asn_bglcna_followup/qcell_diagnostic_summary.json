@@ -1,0 +1,361 @@
+{
+  "qcell_minimum_record": "mol_062857",
+  "subsets": {
+    "all": {
+      "conformations": 300,
+      "psi_range_deg": [
+        -43.55082214597523,
+        45.585582193368005
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.6982193029149824,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 1.0250525969790896,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.87174090725466,
+        "spearman_rho": 0.9726376898938427,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 1.8864143548261871
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 1.421272415166024,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 4.308470454135852,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -4.302244443050431,
+        "spearman_rho": 0.9466900743341591,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.027479317764773175,
+        "force_component_mae_kcal_mol_A": 0.20576577849853986
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.46628975364578346,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.5541365323805483,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.408233425489892,
+        "spearman_rho": 0.9915305725619173,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.22529892297437187
+      }
+    },
+    "within_1_kcal_of_qcell_minimum": {
+      "conformations": 3,
+      "psi_range_deg": [
+        1.396807760167987,
+        22.53657153901285
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 1.1782912564217527,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.3184865378778409,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": 0.30655034916698304,
+        "spearman_rho": 1.0,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 1.8924339590314307
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 4.326530748501619,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.4535344231044085,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": 0.02428630545118815,
+        "spearman_rho": 0.5,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.027479317764773175,
+        "force_component_mae_kcal_mol_A": 0.1820545955523897
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.7449052379791962,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.34980488053747333,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": 0.3366718124893046,
+        "spearman_rho": 1.0,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.20217781122695613
+      }
+    },
+    "within_3_kcal_of_qcell_minimum": {
+      "conformations": 11,
+      "psi_range_deg": [
+        -2.226670458569714,
+        22.53657153901285
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.9182357993822905,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.13852604674682512,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": 0.046494892127521094,
+        "spearman_rho": 0.9454545454545454,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 1.8990725272059246
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 4.036299424533595,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.43574532084651935,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.2659450185168368,
+        "spearman_rho": 0.9454545454545454,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.027479317764773175,
+        "force_component_mae_kcal_mol_A": 0.18493303244853354
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.5782789073916312,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.23749076062783178,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": 0.17004548190173951,
+        "spearman_rho": 0.9090909090909091,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.20647202748491755
+      }
+    },
+    "within_5_kcal_of_qcell_minimum": {
+      "conformations": 22,
+      "psi_range_deg": [
+        -14.559322937625572,
+        22.53657153901285
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.7932367202707074,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.1785290071828702,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.07850418698406224,
+        "spearman_rho": 0.9762845849802373,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 1.8934782001258392
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 3.2780967723783614,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 1.1090478218369115,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -1.02414767067207,
+        "spearman_rho": 0.6352343308865049,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.027479317764773175,
+        "force_component_mae_kcal_mol_A": 0.17578793782166777
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.5085810940244305,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.17231041679907796,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": 0.1003476685345389,
+        "spearman_rho": 0.9853190287972897,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.1932204542562089
+      }
+    },
+    "within_10_kcal_of_qcell_minimum": {
+      "conformations": 91,
+      "psi_range_deg": [
+        -42.93750973298403,
+        33.99576542872342
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.6917761609462054,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.5549615112429265,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.30460211142915256,
+        "spearman_rho": 0.950151297977385,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 1.881323038466624
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 1.7911331045689167,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 2.5958837285023386,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -2.5753584172317177,
+        "spearman_rho": 0.9140149705367098,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.027479317764773175,
+        "force_component_mae_kcal_mol_A": 0.1872042841502881
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.5042255561898198,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.28731273074037217,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": 0.06022249360740484,
+        "spearman_rho": 0.9831501831501832,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.20233539997042962
+      }
+    },
+    "phi_-120_within_15_deg": {
+      "conformations": 20,
+      "psi_range_deg": [
+        -34.638020830409864,
+        31.904205050602936
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.6187576378424685,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.7433150828522535,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.5019006461896984,
+        "spearman_rho": 0.9413533834586465,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 1.9174404969475076
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 1.3316597729777415,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 4.206182351199731,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -4.206182351199731,
+        "spearman_rho": 0.8150375939849623,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.21455750209512264
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.5025640417045268,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.5313969970562515,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.4843962858815282,
+        "spearman_rho": 0.9639097744360902,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.23386398617673168
+      }
+    },
+    "phi_-120_within_15_deg_abs_psi_le_20": {
+      "conformations": 10,
+      "psi_range_deg": [
+        -18.40300666716644,
+        -3.3374483187492525
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.7036993647015296,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 1.0293726570984107,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.6269614854543784,
+        "spearman_rho": 0.8545454545454544,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 1.9366021610754736,
+        "force_component_mae_kcal_mol_A": 1.9263506149145364
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 1.2722410099968364,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 5.070316181253824,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -5.070316181253824,
+        "spearman_rho": 0.7818181818181817,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 3.314835449579199,
+        "force_component_mae_kcal_mol_A": 0.23022729042672033
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.5527802356459657,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.7244452129114034,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.7022451957712275,
+        "spearman_rho": 0.9515151515151514,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.2581905856453944
+      }
+    },
+    "phi_-90_within_15_deg": {
+      "conformations": 77,
+      "psi_range_deg": [
+        -30.691929727439035,
+        22.933810449607158
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.8729940371889015,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.8231796739111195,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.45121050016260394,
+        "spearman_rho": 0.9742625795257374,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 1.8799592322332186
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 1.8109807145307448,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 3.5123288034675286,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -3.506688009442078,
+        "spearman_rho": 0.9726326305273673,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.027479317764773175,
+        "force_component_mae_kcal_mol_A": 0.19408796972700015
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.5638078309351506,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.5038109618914755,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.2900281587568344,
+        "spearman_rho": 0.993085861506914,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.2096656999742882
+      }
+    },
+    "phi_-90_within_15_deg_abs_psi_le_20": {
+      "conformations": 70,
+      "psi_range_deg": [
+        -19.725349162447827,
+        15.591714746616512
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.8921594929055209,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.8060124768072684,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.39844148316787475,
+        "spearman_rho": 0.9777447292450354,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 1.8801275519285399
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 1.8923783736790663,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 3.3910740316393846,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -3.384869158211389,
+        "spearman_rho": 0.9723208818126148,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.027479317764773175,
+        "force_component_mae_kcal_mol_A": 0.19384592804108836
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.5851015874203769,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.5141381015347544,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.2907736376386454,
+        "spearman_rho": 0.9928265243635728,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.2085502427647986
+      }
+    },
+    "phi_-60_within_15_deg": {
+      "conformations": 103,
+      "psi_range_deg": [
+        -43.55082214597523,
+        26.768039098073107
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.7288141059076788,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 1.3203433332796666,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -1.275180830616489,
+        "spearman_rho": 0.9598361375917058,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 1.264778829156973,
+        "force_component_mae_kcal_mol_A": 1.8617072095105676
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 1.2485967407211744,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 4.95375461327798,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -4.95375461327798,
+        "spearman_rho": 0.9301388217721741,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.2035543794669525
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.32614899536144554,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.5948325982317175,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.5620092383015,
+        "spearman_rho": 0.9894346087949744,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.22427477460894651
+      }
+    },
+    "phi_-60_within_15_deg_abs_psi_le_20": {
+      "conformations": 66,
+      "psi_range_deg": [
+        -19.483956952244014,
+        18.97249850947511
+      ],
+      "pretrained": {
+        "group_centered_energy_mae_kcal_mol": 0.7152789313909113,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 1.2627627266386048,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -1.1922818512703124,
+        "spearman_rho": 0.9528232961068783,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.4269292152581965,
+        "force_component_mae_kcal_mol_A": 1.859705735936158
+      },
+      "pair_control": {
+        "group_centered_energy_mae_kcal_mol": 1.207733642836083,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 4.993126330451746,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -4.993126330451746,
+        "spearman_rho": 0.9068990710781758,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.1960229677277041
+      },
+      "pair_relative": {
+        "group_centered_energy_mae_kcal_mol": 0.3300713694627587,
+        "qcell_minimum_anchored_energy_mae_kcal_mol": 0.6200275627405714,
+        "qcell_minimum_anchored_mean_signed_error_kcal_mol": -0.5939147207565721,
+        "spearman_rho": 0.9864732282642732,
+        "qcell_energy_above_subset_min_of_model_pick_kcal_mol": 0.0,
+        "force_component_mae_kcal_mol_A": 0.21284477014480624
+      }
+    }
+  },
+  "molecule_smiles": "COC(=O)[C@H](CC(=O)N[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1NC(C)=O)NC(C)=O",
+  "split": "val",
+  "data": "/home/jiangxin_cluster/github/LiTEN/test/qcell_sugars.h5",
+  "phi_pilot_atoms_1based": [
+    35,
+    28,
+    7,
+    6
+  ],
+  "psi_pilot_atoms_1based": [
+    28,
+    7,
+    6,
+    5
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "data": "/home/jiangxin_cluster/github/LiTEN/test/qcell_sugars.h5",
+  "split": "qcell_split.json",
+  "output": "qcell_run_01",
+  "epochs": 5,
+  "batch_size": 2,
+  "lr": 1e-05,
+  "force_weight": 100.0,
+  "smoke": false
+}

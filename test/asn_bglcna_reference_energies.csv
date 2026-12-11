@@ -1,0 +1,4 @@
+angle_deg,relative_kcal_mol,total_hartree,pbe0_hartree,d3bj_hartree,reference_angle_deg,method
+-120,2.633610670634223,-1425.3356664826754,-1425.2797225536356,-0.05594392903979123,-90,PBE0-D3(BJ)/def2-svp (density fitting; pairwise D3)
+-90,0.0,-1425.3398634084267,-1425.2842518552166,-0.05561155321007071,-90,PBE0-D3(BJ)/def2-svp (density fitting; pairwise D3)
+-60,0.3771000469178484,-1425.3392624612497,-1425.2819742459278,-0.05728821532204619,-90,PBE0-D3(BJ)/def2-svp (density fitting; pairwise D3)

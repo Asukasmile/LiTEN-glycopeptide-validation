@@ -1,0 +1,19 @@
+[
+  {
+    "replica": "replica_03",
+    "previous_core_ps": 6853,
+    "arrival_core_ps": 6854,
+    "from_phi_deg": 25.560496349100685,
+    "to_phi_deg": -37.276750984064186,
+    "previous_dcd_time_ps": 6850.0,
+    "previous_dcd_phi": 37.15818,
+    "previous_dcd_psi": -23.169231,
+    "previous_dcd_asn_chi1": -66.75282,
+    "previous_dcd_asn_chi2": 102.814804,
+    "following_dcd_time_ps": 6855.0,
+    "following_dcd_phi": -52.007565,
+    "following_dcd_psi": 1.5396024,
+    "following_dcd_asn_chi1": -64.96108,
+    "following_dcd_asn_chi2": 97.7608
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "frames": [
+    "pair12_lower",
+    "pair12_higher"
+  ],
+  "source_xyz": "/home/jiangxin_cluster/github/LiTEN-FF/test/asn_bglcna_followup/parallel_conformer_screen/chi2_20ps_reference/glycopeptide_qm_candidates.xyz",
+  "source_sha256": "17ef1f51449625e7ce1e1af75e0527d4ed7f2f207c2dfa21235899f945c2ec65",
+  "basis": "def2-tzvp",
+  "threads_per_job": 12,
+  "pyscf_memory_mb_per_job": 50000,
+  "method": "PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",
+  "uid": 12051,
+  "submitted_utc": "2026-12-10T13:19:29.194368+00:00",
+  "force_unit": "kcal/mol/angstrom",
+  "grid_response": true,
+  "auxiliary_basis_response": true,
+  "delta_definition": "higher chi2 (CHARMM snapshot) minus lower chi2 (hybrid snapshot)"
+}

@@ -1,0 +1,5 @@
+pair,frame_id,trajectory_model,time_ps,source_positions,frame_index_zero_based,phi_deg,psi_deg,asn_chi1_deg,asn_backbone_phi_deg,asn_backbone_psi_deg,asn_chi2_deg
+11,pair11_lower,hybrid,17.07,glycopeptide_baseline/liten_water_nvt_20ps_gauche_repeats/gauche_03/hybrid/block_68000_72000/positions.npz,6,-75.4716739151836,-1.8492162774675571,-61.59007080968043,76.5357644236863,168.3187384550056,7.148517336513501
+11,pair11_higher,charmm,13.89,glycopeptide_baseline/liten_water_nvt_20ps_gauche_repeats/gauche_03/charmm/block_52000_56000/positions.npz,88,-76.86127308613217,-1.5751616495448464,-59.88089551729622,73.31857536703275,167.29067179327066,83.66989736357904
+12,pair12_lower,hybrid,15.73,glycopeptide_baseline/liten_water_nvt_20ps_gauche_repeats/gauche_03/hybrid/block_60000_64000/positions.npz,72,-73.04999597992908,-13.32218156566433,-70.75800772982385,65.73617531239645,153.85365584698562,-4.0722252975117454
+12,pair12_higher,charmm,12.23,glycopeptide_baseline/liten_water_nvt_20ps_gauche_repeats/gauche_03/charmm/block_48000_52000/positions.npz,22,-68.0994288968617,-12.087731639789057,-64.73062006655091,63.60717752528804,141.90031063116416,75.52448004078668

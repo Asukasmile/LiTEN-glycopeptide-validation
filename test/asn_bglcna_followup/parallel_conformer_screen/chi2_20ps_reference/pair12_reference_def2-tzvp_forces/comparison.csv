@@ -1,0 +1,3 @@
+pair,delta_definition,reference_method,reference_kcal_mol,model,model_kcal_mol,signed_error_kcal_mol,absolute_error_kcal_mol
+12,higher chi2 (CHARMM snapshot) minus lower chi2 (hybrid snapshot),"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",45.56611134246966,pretrained,46.10498895254898,0.538877610079318,0.538877610079318
+12,higher chi2 (CHARMM snapshot) minus lower chi2 (hybrid snapshot),"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",45.56611134246966,pair_relative,30.51743090308189,-15.04868043938777,15.04868043938777

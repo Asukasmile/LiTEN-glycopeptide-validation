@@ -1,0 +1,39 @@
+{
+  "platform": "CPU",
+  "platform_properties": {
+    "Threads": "8"
+  },
+  "seed": 2026,
+  "timestep_fs": 2.0,
+  "temperature_K": 300,
+  "pressure_bar": 1,
+  "phases_ps": {
+    "NVT": 10,
+    "NPT": 20,
+    "production": 30
+  },
+  "initial_potential_kj_mol": -4747.536379909049,
+  "minimized_potential_kj_mol": -29417.416419509467,
+  "production": {
+    "temperature_K": {
+      "min": 283.36692371932935,
+      "mean": 300.485326741911,
+      "max": 320.67113973612095
+    },
+    "density_g_ml": {
+      "min": 0.9965476564447447,
+      "mean": 1.0248102594796766,
+      "max": 1.0495763430155036
+    },
+    "C1_ND2_A": {
+      "min": 1.3641339799913017,
+      "mean": 1.4321306016547088,
+      "max": 1.5291990195553675
+    },
+    "sugar_ring_rmsd_A": {
+      "min": 0.033644158570144536,
+      "mean": 0.06469318368750625,
+      "max": 0.12638198601939105
+    }
+  }
+}

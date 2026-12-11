@@ -1,0 +1,3 @@
+frame,model,atom1_zero_based,atom2_zero_based,cutoff_angstrom,chi1_displacement_at_cutoff_rad,pre_crossing_pair_in_graph,energy_jump_kcal_mol_increasing_chi1
+pair6_lower,pretrained,12,27,5.0,-0.0003909040078952165,False,-0.010173474367141723
+pair6_lower,pair_relative,12,27,5.0,-0.0003909040078952165,False,-0.01077191403579712

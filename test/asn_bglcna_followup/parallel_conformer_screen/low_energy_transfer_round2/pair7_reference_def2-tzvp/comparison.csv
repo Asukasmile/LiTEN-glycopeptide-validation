@@ -1,0 +1,3 @@
+pair,delta_definition,reference_method,reference_kcal_mol,model,model_kcal_mol,signed_error_kcal_mol,absolute_error_kcal_mol
+7,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",1.0026417245094783,pretrained,0.475161096912384,-0.5274806275970942,0.5274806275970942
+7,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",1.0026417245094783,pair_relative,0.17055530556678772,-0.8320864189426906,0.8320864189426906

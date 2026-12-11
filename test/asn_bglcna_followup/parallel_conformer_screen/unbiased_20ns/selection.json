@@ -1,0 +1,27 @@
+{
+  "trajectory": "glycopeptide_baseline/replicas_20ns",
+  "discarded_first_ps": 10000,
+  "phi_region_deg": [
+    -80,
+    -50
+  ],
+  "chi1_gauche_minus_deg": [
+    -90,
+    -35
+  ],
+  "chi1_trans_abs_min_deg": 150,
+  "minimum_time_separation_for_reused_replica_ps": 500,
+  "angular_scales_and_strict_tolerances_deg": {
+    "phi": 5,
+    "psi": 10,
+    "asn_chi2": 10,
+    "asn_backbone_phi": 15,
+    "asn_backbone_psi": 15
+  },
+  "coordinates_sha256": "626481a16174c9bb81e89a2ba60df38256cc26955ae042a810e0e5f5c1945d0d",
+  "models": {
+    "pretrained": "/home/jiangxin_cluster/github/LiTEN-FF/checkpoints/LiTEN_SPICE.model",
+    "pair_relative": "/home/jiangxin_cluster/github/LiTEN-FF/test/qcell_pair_relative/best.pt"
+  },
+  "within_pair_delta_definition": "gauche_minus minus trans"
+}

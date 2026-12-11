@@ -1,0 +1,13 @@
+origin,core_threshold_deg,dwell_ps,core_at_100_ps,new_negative_to_positive,new_positive_to_negative,new_crossing_confirmation_times_ps
+lower_chi1,20,5,-1,0,0,
+lower_chi1,20,10,-1,0,0,
+lower_chi1,25,5,-1,0,0,
+lower_chi1,25,10,-1,0,0,
+lower_chi1,30,5,-1,0,0,
+lower_chi1,30,10,-1,0,0,
+higher_chi1,20,5,1,0,1,294
+higher_chi1,20,10,1,0,1,299
+higher_chi1,25,5,1,0,1,295
+higher_chi1,25,10,1,0,0,
+higher_chi1,30,5,1,0,1,297
+higher_chi1,30,10,1,0,0,

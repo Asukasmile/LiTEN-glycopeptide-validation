@@ -1,0 +1,9 @@
+pair,delta_definition,reference_method,reference_kcal_mol,model,model_kcal_mol,signed_error_kcal_mol,absolute_error_kcal_mol,ordering_agrees
+7,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",1.0026417245094783,pretrained,0.475161096912384,-0.5274806275970942,0.5274806275970942,True
+7,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",1.0026417245094783,pair_relative,0.17055530556678772,-0.8320864189426906,0.8320864189426906,True
+8,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",-2.945560065054872,pretrained,-1.2662983388748168,1.6792617261800553,1.6792617261800553,True
+8,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",-2.945560065054872,pair_relative,-2.337505345767975,0.6080547192868972,0.6080547192868972,True
+9,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",-4.293862911880396,pretrained,-8.099880915250777,-3.806018003370381,3.806018003370381,True
+9,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",-4.293862911880396,pair_relative,0.9144158137054442,5.20827872558584,5.20827872558584,False
+10,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",5.9127051734751666,pretrained,7.505031884607314,1.5923267111321477,1.5923267111321477,True
+10,higher chi1 minus lower chi1,"PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",5.9127051734751666,pair_relative,-1.7576173068408965,-7.670322480316063,7.670322480316063,False

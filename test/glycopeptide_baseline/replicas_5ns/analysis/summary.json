@@ -1,0 +1,339 @@
+{
+  "default_discard_ps": 500,
+  "phi_cores_deg": [
+    -25,
+    25
+  ],
+  "torsions_atom_indices_zero_based": {
+    "phi": [
+      53,
+      49,
+      15,
+      13
+    ],
+    "psi": [
+      49,
+      15,
+      13,
+      10
+    ],
+    "asn_chi1": [
+      6,
+      8,
+      10,
+      13
+    ],
+    "asn_chi2": [
+      8,
+      10,
+      13,
+      14
+    ],
+    "asn_backbone_phi": [
+      4,
+      6,
+      8,
+      17
+    ],
+    "asn_backbone_psi": [
+      6,
+      8,
+      17,
+      19
+    ]
+  },
+  "trace_and_dcd_intervals_ps": [
+    1,
+    5
+  ],
+  "replicas": {
+    "replica_01": {
+      "production_start": {
+        "phi_deg": -65.86911037626534,
+        "psi_deg": -0.020446195490808117,
+        "C1_ND2_A": 1.4190425631832122,
+        "potential_kj_mol": -24815.623586098183,
+        "box_volume_nm3": 18.56401631149646
+      },
+      "duration_ps": 5000,
+      "dcd_frames": 1000,
+      "core_exchange_ps_by_threshold_deg": {
+        "15": [],
+        "25": [],
+        "35": []
+      },
+      "burn_in_sensitivity": {
+        "0": {
+          "samples_1ps": 5000,
+          "phi_deg_q05_q50_q95": [
+            -82.10595740374283,
+            -67.87940250649768,
+            -53.06567804001104
+          ],
+          "psi_deg_q05_q50_q95": [
+            -18.194054351655254,
+            -0.7474923405464515,
+            15.56158969771037
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 5000,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 0.966,
+          "asn_chi1_fraction_gauche_minus": 0.034,
+          "link_length_A_q05_q50_q95": [
+            1.3836910375055056,
+            1.430583852454618,
+            1.4804355570205365
+          ]
+        },
+        "500": {
+          "samples_1ps": 4500,
+          "phi_deg_q05_q50_q95": [
+            -82.1151822654539,
+            -67.8999347122188,
+            -53.20629718706688
+          ],
+          "psi_deg_q05_q50_q95": [
+            -18.131097089018077,
+            -0.8780166396083746,
+            15.623435640037117
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 4500,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 0.9622222222222222,
+          "asn_chi1_fraction_gauche_minus": 0.03777777777777778,
+          "link_length_A_q05_q50_q95": [
+            1.3837254512509076,
+            1.4304280394290516,
+            1.480582804290973
+          ]
+        },
+        "1000": {
+          "samples_1ps": 4000,
+          "phi_deg_q05_q50_q95": [
+            -82.09861699083521,
+            -67.79241959821874,
+            -53.20629718706688
+          ],
+          "psi_deg_q05_q50_q95": [
+            -18.262892375791576,
+            -0.8751043436098471,
+            15.66266234462791
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 4000,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 0.9575,
+          "asn_chi1_fraction_gauche_minus": 0.0425,
+          "link_length_A_q05_q50_q95": [
+            1.384124527933433,
+            1.4301620391389247,
+            1.479908043275358
+          ]
+        }
+      }
+    },
+    "replica_02": {
+      "production_start": {
+        "phi_deg": -102.39134121966731,
+        "psi_deg": 1.45922463091094,
+        "C1_ND2_A": 1.437673866002986,
+        "potential_kj_mol": -24804.10166101952,
+        "box_volume_nm3": 18.551635919188936
+      },
+      "duration_ps": 5000,
+      "dcd_frames": 1000,
+      "core_exchange_ps_by_threshold_deg": {
+        "15": [],
+        "25": [],
+        "35": []
+      },
+      "burn_in_sensitivity": {
+        "0": {
+          "samples_1ps": 5000,
+          "phi_deg_q05_q50_q95": [
+            -94.37974393838921,
+            -73.40361590377945,
+            -53.922441836972496
+          ],
+          "psi_deg_q05_q50_q95": [
+            -20.615314491215624,
+            -3.1211966354865606,
+            14.36471066781056
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 5000,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 1.0,
+          "asn_chi1_fraction_gauche_minus": 0.0,
+          "link_length_A_q05_q50_q95": [
+            1.3814416920891524,
+            1.4316635276387557,
+            1.4807882088431579
+          ]
+        },
+        "500": {
+          "samples_1ps": 4500,
+          "phi_deg_q05_q50_q95": [
+            -94.51239052860073,
+            -73.60286599598415,
+            -53.89157158654906
+          ],
+          "psi_deg_q05_q50_q95": [
+            -20.82450481608862,
+            -3.1725658152140883,
+            14.366720944793544
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 4500,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 1.0,
+          "asn_chi1_fraction_gauche_minus": 0.0,
+          "link_length_A_q05_q50_q95": [
+            1.3813379741706633,
+            1.4317018173757505,
+            1.480372622012335
+          ]
+        },
+        "1000": {
+          "samples_1ps": 4000,
+          "phi_deg_q05_q50_q95": [
+            -93.9924530189231,
+            -73.58233628673486,
+            -53.94517830094156
+          ],
+          "psi_deg_q05_q50_q95": [
+            -20.84908032728389,
+            -3.3091053228263485,
+            14.113360832841394
+          ],
+          "phi_fraction_below_zero": 1.0,
+          "phi_fraction_in_negative_core": 1.0,
+          "phi_fraction_in_positive_core": 0.0,
+          "phi_samples_in_negative_core": 4000,
+          "phi_samples_in_positive_core": 0,
+          "phi_sign_changes": 0,
+          "asn_chi1_fraction_trans": 1.0,
+          "asn_chi1_fraction_gauche_minus": 0.0,
+          "link_length_A_q05_q50_q95": [
+            1.381642717859211,
+            1.4316348394217104,
+            1.4806442571899323
+          ]
+        }
+      }
+    },
+    "replica_03": {
+      "production_start": {
+        "phi_deg": 48.952496823372634,
+        "psi_deg": 17.5647809907473,
+        "C1_ND2_A": 1.4266214654482523,
+        "potential_kj_mol": -24972.108381774935,
+        "box_volume_nm3": 18.19628818928659
+      },
+      "duration_ps": 5000,
+      "dcd_frames": 1000,
+      "core_exchange_ps_by_threshold_deg": {
+        "15": [],
+        "25": [],
+        "35": []
+      },
+      "burn_in_sensitivity": {
+        "0": {
+          "samples_1ps": 5000,
+          "phi_deg_q05_q50_q95": [
+            32.43840652139869,
+            50.148447592240416,
+            67.39005604815553
+          ],
+          "psi_deg_q05_q50_q95": [
+            -23.732550624630612,
+            -4.126743530735341,
+            15.317100834250743
+          ],
+          "phi_fraction_below_zero": 0.0006,
+          "phi_fraction_in_negative_core": 0.0,
+          "phi_fraction_in_positive_core": 0.987,
+          "phi_samples_in_negative_core": 0,
+          "phi_samples_in_positive_core": 4935,
+          "phi_sign_changes": 6,
+          "asn_chi1_fraction_trans": 0.047,
+          "asn_chi1_fraction_gauche_minus": 0.953,
+          "link_length_A_q05_q50_q95": [
+            1.3879014635251343,
+            1.4353500984348708,
+            1.4856503925771782
+          ]
+        },
+        "500": {
+          "samples_1ps": 4500,
+          "phi_deg_q05_q50_q95": [
+            32.09112058822626,
+            49.816765117741966,
+            66.60524202537282
+          ],
+          "psi_deg_q05_q50_q95": [
+            -23.98121484666617,
+            -4.22807378227809,
+            15.27435696688923
+          ],
+          "phi_fraction_below_zero": 0.0006666666666666666,
+          "phi_fraction_in_negative_core": 0.0,
+          "phi_fraction_in_positive_core": 0.9866666666666667,
+          "phi_samples_in_negative_core": 0,
+          "phi_samples_in_positive_core": 4440,
+          "phi_sign_changes": 6,
+          "asn_chi1_fraction_trans": 0.0,
+          "asn_chi1_fraction_gauche_minus": 1.0,
+          "link_length_A_q05_q50_q95": [
+            1.3875589775278117,
+            1.435220381004418,
+            1.4854622283134373
+          ]
+        },
+        "1000": {
+          "samples_1ps": 4000,
+          "phi_deg_q05_q50_q95": [
+            31.68645765691331,
+            49.82475075388806,
+            66.74500910980431
+          ],
+          "psi_deg_q05_q50_q95": [
+            -23.938716334984377,
+            -4.180238298952235,
+            15.274356966889208
+          ],
+          "phi_fraction_below_zero": 0.00075,
+          "phi_fraction_in_negative_core": 0.0,
+          "phi_fraction_in_positive_core": 0.9855,
+          "phi_samples_in_negative_core": 0,
+          "phi_samples_in_positive_core": 3942,
+          "phi_sign_changes": 6,
+          "asn_chi1_fraction_trans": 0.0,
+          "asn_chi1_fraction_gauche_minus": 1.0,
+          "link_length_A_q05_q50_q95": [
+            1.3872889378133566,
+            1.435165205128373,
+            1.485448484623325
+          ]
+        }
+      }
+    }
+  }
+}

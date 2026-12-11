@@ -1,0 +1,64 @@
+﻿主题,条件,指标,单位,模型,数值
+QCell,训练,构象数,个,QCell,11000
+QCell,验证,构象数,个,QCell,1400
+QCell,测试,构象数,个,QCell,1100
+QCell 诊断,300 个验证片段,相对能量 MAE,kcal/mol,预训练,1.0250526
+QCell 诊断,300 个验证片段,力分量 MAE,kcal/mol/Å,预训练,1.8864144
+QCell 诊断,300 个验证片段,相对能量 MAE,kcal/mol,能差微调,0.55413653
+QCell 诊断,300 个验证片段,力分量 MAE,kcal/mol/Å,能差微调,0.22529892
+QCell 诊断,300 个验证片段,相对能量 MAE,kcal/mol,仅能量和力微调,4.3084705
+QCell 诊断,300 个验证片段,力分量 MAE,kcal/mol/Å,仅能量和力微调,0.20576578
+QCell 诊断,11 个低能验证片段,相对能量 MAE,kcal/mol,预训练,0.13852605
+QCell 诊断,11 个低能验证片段,力分量 MAE,kcal/mol/Å,预训练,1.8990725
+QCell 诊断,11 个低能验证片段,相对能量 MAE,kcal/mol,能差微调,0.23749076
+QCell 诊断,11 个低能验证片段,力分量 MAE,kcal/mol/Å,能差微调,0.20647203
+QCell 诊断,11 个低能验证片段,相对能量 MAE,kcal/mol,仅能量和力微调,0.43574532
+QCell 诊断,11 个低能验证片段,力分量 MAE,kcal/mol/Å,仅能量和力微调,0.18493303
+气相 DFT,完整糖肽第 1 对,构象能差,kcal/mol,DFT,10.110903
+气相 DFT,完整糖肽第 1 对,构象能差,kcal/mol,预训练,10.027455
+气相 DFT,完整糖肽第 1 对,构象能差,kcal/mol,能差微调,6.6402866
+气相 DFT,完整糖肽第 2 对,构象能差,kcal/mol,DFT,-1.3445182
+气相 DFT,完整糖肽第 2 对,构象能差,kcal/mol,预训练,-1.4512162
+气相 DFT,完整糖肽第 2 对,构象能差,kcal/mol,能差微调,-0.30699955
+气相 DFT,完整糖肽第 3 对,构象能差,kcal/mol,DFT,10.498738
+气相 DFT,完整糖肽第 3 对,构象能差,kcal/mol,预训练,10.392503
+气相 DFT,完整糖肽第 3 对,构象能差,kcal/mol,能差微调,6.8706858
+气相 DFT,完整糖肽第 6 对,构象能差,kcal/mol,DFT,-0.77835375
+气相 DFT,完整糖肽第 6 对,构象能差,kcal/mol,预训练,-1.3452924
+气相 DFT,完整糖肽第 6 对,构象能差,kcal/mol,能差微调,0.30520423
+气相 DFT,完整糖肽 4 对,构象能差 MAE,kcal/mol,预训练,0.21582982
+气相 DFT,完整糖肽 4 对,构象能差 MAE,kcal/mol,能差微调,2.3049363
+截断修正,264 次配对越界,最大能量跳变绝对值,kcal/mol,原始截断,0.075403398
+截断修正,umbrella_pair1_lower，250 fs NVE，0.25 fs 步长,终点能量变化绝对值,kcal/mol,原始截断,0.54875504
+截断修正,264 次配对越界,最大能量跳变绝对值,kcal/mol,平滑截断,0.001795319
+截断修正,umbrella_pair1_lower，250 fs NVE，0.25 fs 步长,终点能量变化绝对值,kcal/mol,平滑截断,0.028425812
+2 ps 显式水 NVE,replica_01,终点总能量变化,kJ/mol,纯 CHARMM,-0.069836864
+2 ps 显式水 NVE,replica_01,糖苷键最短键长,Å,纯 CHARMM,1.3514224
+2 ps 显式水 NVE,replica_01,糖苷键最长键长,Å,纯 CHARMM,1.5255411
+2 ps 显式水 NVE,replica_01,终点总能量变化,kJ/mol,LiTEN-FF/CHARMM,-0.11617138
+2 ps 显式水 NVE,replica_01,糖苷键最短键长,Å,LiTEN-FF/CHARMM,1.3590266
+2 ps 显式水 NVE,replica_01,糖苷键最长键长,Å,LiTEN-FF/CHARMM,1.5054528
+2 ps 显式水 NVE,replica_02,终点总能量变化,kJ/mol,纯 CHARMM,8.6755546e-05
+2 ps 显式水 NVE,replica_02,糖苷键最短键长,Å,纯 CHARMM,1.34258
+2 ps 显式水 NVE,replica_02,糖苷键最长键长,Å,纯 CHARMM,1.5099408
+2 ps 显式水 NVE,replica_02,终点总能量变化,kJ/mol,LiTEN-FF/CHARMM,-0.10326227
+2 ps 显式水 NVE,replica_02,糖苷键最短键长,Å,LiTEN-FF/CHARMM,1.3527161
+2 ps 显式水 NVE,replica_02,糖苷键最长键长,Å,LiTEN-FF/CHARMM,1.5386333
+2 ps 显式水 NVE,replica_03,终点总能量变化,kJ/mol,纯 CHARMM,-0.076644244
+2 ps 显式水 NVE,replica_03,糖苷键最短键长,Å,纯 CHARMM,1.3472694
+2 ps 显式水 NVE,replica_03,糖苷键最长键长,Å,纯 CHARMM,1.5441871
+2 ps 显式水 NVE,replica_03,终点总能量变化,kJ/mol,LiTEN-FF/CHARMM,-0.11679313
+2 ps 显式水 NVE,replica_03,糖苷键最短键长,Å,LiTEN-FF/CHARMM,1.355914
+2 ps 显式水 NVE,replica_03,糖苷键最长键长,Å,LiTEN-FF/CHARMM,1.5573715
+10 ps 显式水 NVT,trans,糖苷二面角 φ中位数,°,纯 CHARMM,-66.17261
+10 ps 显式水 NVT,gauche_minus,糖苷二面角 φ中位数,°,纯 CHARMM,-76.972899
+10 ps 显式水 NVT,trans,糖苷二面角 φ中位数,°,LiTEN-FF/CHARMM,-87.089728
+10 ps 显式水 NVT,gauche_minus,糖苷二面角 φ中位数,°,LiTEN-FF/CHARMM,-67.399822
+10 ps 显式水 NVT,trans,Asn 侧链二面角 χ₂中位数,°,纯 CHARMM,65.572911
+10 ps 显式水 NVT,gauche_minus,Asn 侧链二面角 χ₂中位数,°,纯 CHARMM,-12.866004
+10 ps 显式水 NVT,trans,Asn 侧链二面角 χ₂中位数,°,LiTEN-FF/CHARMM,29.339444
+10 ps 显式水 NVT,gauche_minus,Asn 侧链二面角 χ₂中位数,°,LiTEN-FF/CHARMM,-18.506945
+10 ps 显式水 NVT,trans,OD1 3.5 Å 内平均水分子数,个,纯 CHARMM,3.46
+10 ps 显式水 NVT,gauche_minus,OD1 3.5 Å 内平均水分子数,个,纯 CHARMM,2.674
+10 ps 显式水 NVT,trans,OD1 3.5 Å 内平均水分子数,个,LiTEN-FF/CHARMM,2.706
+10 ps 显式水 NVT,gauche_minus,OD1 3.5 Å 内平均水分子数,个,LiTEN-FF/CHARMM,3.024
