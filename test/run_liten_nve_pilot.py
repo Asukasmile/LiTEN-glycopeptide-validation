@@ -52,11 +52,11 @@ def read_frames(path, origin, elements):
 
 
 class Potential:
-    def __init__(self, elements, taper_width=0., device="cpu"):
+    def __init__(self, elements, taper_width=0., device="cpu", *, checkpoint=CHECKPOINT):
         sys.path.insert(0, str(HERE.parent))
         torch.set_num_threads(2)
         self.device = torch.device(device)
-        self.model = load_inference_model(CHECKPOINT, self.device)
+        self.model = load_inference_model(checkpoint, self.device)
         if taper_width:
             taper_message_bias(self.model, taper_width)
         self.dtype = next(self.model.parameters()).dtype

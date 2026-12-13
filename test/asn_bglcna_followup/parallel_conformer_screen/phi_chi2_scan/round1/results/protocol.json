@@ -1,0 +1,57 @@
+{
+  "solute": "Ac-Asn(\u03b2GlcNAc)-Ala-Thr-NHMe",
+  "anchor_frames": {
+    "0": "pair13_lower",
+    "85": "pair13_higher"
+  },
+  "anchor_reference": "asn_bglcna_followup/parallel_conformer_screen/chi2_backbone_scan/pair13_reference_def2-tzvp_forces",
+  "anchor_reference_sha256": "66fbdfc33fc714df7b855de20f5b29d4c1a942fe98a619a6df048eec80f123b2",
+  "geometry": "GFN2-xTB relaxed \u03c6 scan continuing from matched pair 13 anchors",
+  "fixed_dihedrals": [
+    "psi",
+    "asn_chi1",
+    "asn_chi2"
+  ],
+  "frozen_backbone_atoms_zero_based": [
+    0,
+    4,
+    5,
+    6,
+    8,
+    17,
+    18,
+    19,
+    21,
+    27,
+    28,
+    29,
+    31,
+    41,
+    42,
+    43,
+    45
+  ],
+  "reference_method": "PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",
+  "pretrained_taper_width_A": 0.2,
+  "dft_target_phi_deg_excluding_anchors": [
+    -105,
+    -55,
+    0,
+    60
+  ],
+  "alternative_geometry_selection": {
+    "chi2_085_phi_+000": {
+      "original_xtb_hartree": -128.8212154647498,
+      "smaller_step_xtb_hartree": -128.81692945902344,
+      "selected": "original scan with lower GFN2-xTB energy"
+    },
+    "chi2_085_phi_+060": {
+      "original_xtb_hartree": -128.8302719297396,
+      "smaller_step_xtb_hartree": -128.82801951508313,
+      "selected": "original scan with lower GFN2-xTB energy"
+    }
+  },
+  "geometry_count": 10,
+  "dft_new_count": 8,
+  "structures_sha256": "caae01d63bc0c7e781c75e6322bddb50a5b0cc265c207ea8a3b911d9d2717fcf"
+}

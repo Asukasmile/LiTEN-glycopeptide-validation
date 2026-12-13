@@ -1,0 +1,30 @@
+{
+  "method": "PBE0-D3(BJ)/def2-TZVP, gas phase, fixed trajectory geometries",
+  "selection": "Geometry only, recorded without using LiTEN-FF predictions or DFT energies",
+  "difference": "more negative \u03c6 minus reference \u03c6, for each pair",
+  "water_model_selection_window_ps": [
+    5.0,
+    10.0
+  ],
+  "reference_phi_range_deg": [
+    -90.0,
+    -75.0
+  ],
+  "coangle_matching_limits_deg": {
+    "psi": 10.0,
+    "asn_chi1": 12.0,
+    "asn_chi2": 15.0,
+    "asn_backbone_phi": 15.0,
+    "asn_backbone_psi": 15.0
+  },
+  "backbone_pair_rmsd_limit_A": {
+    "LiTEN_frame_pairs": 0.7,
+    "independent_CHARMM_pair": 0.95
+  },
+  "water_frame_sources": "pair 1 uses time-separated snapshots from one run; pairs 2 and 3 span the two models; pair 3 can use a near-angle snapshot from another repeat",
+  "input_sha256": "ca35154872c5a5c034a54b4eabe7115e499bbb1cbfaab4c73f43cd8f281e45ff",
+  "checkpoint_sha256": {
+    "pretrained": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45",
+    "qcell_finetuned": "90ee4009a19ecdf348bd09247d46022729e7c6d95b8d9704a9f9e5e6c06374c5"
+  }
+}

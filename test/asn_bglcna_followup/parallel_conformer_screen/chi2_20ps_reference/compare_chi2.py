@@ -26,7 +26,6 @@ TRAJECTORY = BASE / "liten_water_nvt_20ps_gauche_repeats/gauche_03"
 PAIRS = {11: (17.07, 13.89), 12: (15.73, 12.23)}
 ANCHORS = ("phi", "psi", "asn_chi1", "asn_backbone_phi", "asn_backbone_psi")
 GAP = "higher chi2 (CHARMM snapshot) minus lower chi2 (hybrid snapshot)"
-XYZ_FILE = HERE / "glycopeptide_qm_candidates.xyz"
 MODELS = ("charmm_gas", "pretrained_smoothed", "pair_relative")
 N_SOLUTE = 77
 
@@ -109,6 +108,12 @@ def prepare():
             if abs((higher[angle] - lower[angle] + 180) % 360 - 180) > limit:
                 raise ValueError(f"Pair {pair} has excessive mismatch in {angle}")
 
+    predictions = score_models(coordinates, packed, elements, config["bias_taper_width_A"])
+    write_scored_inputs(HERE, PAIRS, coordinates, elements, predictions)
+    write_table(HERE / "selected_frames.csv", geometry_rows)
+
+
+def score_models(coordinates, packed, elements, taper_width):
     system, integrator, context = charmm_gas_context()
     charmm = {name: charmm_energy_force(context, xyz) for name, xyz in packed.items()}
     shifted = next(iter(packed.values())).copy()
@@ -119,7 +124,7 @@ def prepare():
         raise ValueError("The isolated CHARMM result depends on dummy-water positions")
     del context, integrator, system
 
-    pretrained = Potential(elements, taper_width=config["bias_taper_width_A"], device="cpu")
+    pretrained = Potential(elements, taper_width=taper_width, device="cpu")
     pre = {}
     for name, xyz in coordinates.items():
         position = pretrained.position(xyz)
@@ -127,32 +132,35 @@ def prepare():
     z = torch.tensor([ATOMIC_NUMBERS[element] for element in elements], dtype=torch.long)
     tensors = {name: torch.tensor(xyz, dtype=torch.float32) for name, xyz in coordinates.items()}
     adapted = score_scan(WORKSPACE / "qcell_pair_relative/best.pt", z, tensors, torch.device("cpu"), with_forces=True)
+    return charmm, pre, adapted
 
-    with XYZ_FILE.open("x") as f:
-        for row in geometry_rows:
-            name = row["frame_id"]
+
+def write_scored_inputs(screen, pairs, coordinates, elements, predictions):
+    charmm, pre, adapted = predictions
+    xyz_file = screen / "glycopeptide_qm_candidates.xyz"
+    with xyz_file.open("x") as f:
+        for name, positions in coordinates.items():
             f.write(f"{N_SOLUTE}\n{name} charge=0 multiplicity=1 units=angstrom\n")
-            for element, (x, y, z_coord) in zip(elements, coordinates[name]):
+            for element, (x, y, z_coord) in zip(elements, positions):
                 f.write(f"{element:2s} {x:17.9f} {y:17.9f} {z_coord:17.9f}\n")
-    write_table(HERE / "selected_frames.csv", geometry_rows)
     scores = []
-    for pair in PAIRS:
+    for pair in pairs:
         lower, higher = frame_names(pair)
         row = {"pair": pair, "lower_frame": lower, "higher_frame": higher}
         for model, values in (("pretrained", pre), ("pair_relative", adapted)):
             row[f"{model}_lower_hartree"], row[f"{model}_higher_hartree"] = values[lower][0], values[higher][0]
             row[f"{model}_delta_higher_minus_lower_kcal_mol"] = (values[higher][0] - values[lower][0]) * HARTREE_TO_KCAL_MOL
         scores.append(row)
-    write_table(HERE / "glycopeptide_liten_scores.csv", scores)
-    with (HERE / "model_predictions.npz").open("xb") as f:
-        np.savez(f, names=list(coordinates), elements=elements, xyz_sha256=hashlib.sha256(XYZ_FILE.read_bytes()).hexdigest(),
+    write_table(screen / "glycopeptide_liten_scores.csv", scores)
+    with (screen / "model_predictions.npz").open("xb") as f:
+        np.savez(f, names=list(coordinates), elements=elements, xyz_sha256=hashlib.sha256(xyz_file.read_bytes()).hexdigest(),
                  charmm_gas_energies=[p[0] for p in charmm.values()],
                  charmm_gas_forces=[p[1] for p in charmm.values()],
                  pretrained_smoothed_energies=[pre[n][0] * HARTREE_TO_KCAL_MOL for n in coordinates],
                  pretrained_smoothed_forces=[pre[n][1] * HARTREE_TO_KCAL_MOL for n in coordinates],
                  pair_relative_energies=[adapted[n][0] * HARTREE_TO_KCAL_MOL for n in coordinates],
                  pair_relative_forces=[adapted[n][1] * HARTREE_TO_KCAL_MOL for n in coordinates])
-    for pair in PAIRS:
+    for pair in pairs:
         a, b = frame_names(pair)
         print(f"Pair {pair} higher-minus-lower χ₂ model gaps (kcal/mol): "
               f"CHARMM {charmm[b][0]-charmm[a][0]:+.3f}, "
@@ -160,14 +168,15 @@ def prepare():
               f"QCell fine-tuned {(adapted[b][0]-adapted[a][0])*HARTREE_TO_KCAL_MOL:+.3f}", flush=True)
 
 
-def analyze(pair):
-    directory = HERE / f"pair{pair}_reference_def2-tzvp_forces"
+def analyze(pair, screen=HERE, gap_definition=GAP):
+    directory = screen / f"pair{pair}_reference_def2-tzvp_forces"
     cfg = json.loads((directory / "settings.json").read_text())
     names = frame_names(pair)
-    if tuple(cfg["frames"]) != names or cfg.get("delta_definition") != GAP:
+    if tuple(cfg["frames"]) != names or cfg.get("delta_definition") != gap_definition:
         raise ValueError("Unexpected DFT conformer definition")
-    frames = read_pair(XYZ_FILE, names)
-    checksum = hashlib.sha256(XYZ_FILE.read_bytes()).hexdigest()
+    xyz_file = screen / "glycopeptide_qm_candidates.xyz"
+    frames = read_pair(xyz_file, names)
+    checksum = hashlib.sha256(xyz_file.read_bytes()).hexdigest()
     topology = CharmmPsfFile(str(BASE / "system/solute.psf")).topology
     torsions = torsion_indices()
     chi2 = torsions["asn_chi2"]
@@ -175,7 +184,7 @@ def analyze(pair):
     # Use the same linkage atom set used by the previously reported χ₁ comparisons.
     _, linkage = local_atoms(topology, torsions, N_SOLUTE)
     gap_rows, force_rows = [], []
-    with np.load(HERE / "model_predictions.npz", allow_pickle=False) as models:
+    with np.load(screen / "model_predictions.npz", allow_pickle=False) as models:
         if checksum != cfg["source_sha256"] or checksum != str(models["xyz_sha256"]):
             raise ValueError("Model predictions and DFT must refer to the same coordinates")
         indices = [list(models["names"]).index(name) for name in names]
@@ -184,7 +193,7 @@ def analyze(pair):
         for model in MODELS:
             energies = models[f"{model}_energies"][indices]
             gap = energies[1] - energies[0]
-            gap_rows.append({"pair": pair, "delta_definition": GAP, "model": model,
+            gap_rows.append({"pair": pair, "delta_definition": gap_definition, "model": model,
                              "dft_gap_kcal_mol": ref_gap, "model_gap_kcal_mol": gap,
                              "signed_error_kcal_mol": gap-ref_gap,
                              "absolute_error_kcal_mol": abs(gap-ref_gap),
@@ -220,9 +229,11 @@ def analyze(pair):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--analyze-pair", type=int, choices=PAIRS)
+    parser.add_argument("--analyze-pair", type=int)
+    parser.add_argument("--screen", type=Path, default=HERE)
+    parser.add_argument("--delta-definition", default=GAP)
     args = parser.parse_args()
     if args.analyze_pair is None:
         prepare()
     else:
-        analyze(args.analyze_pair)
+        analyze(args.analyze_pair, args.screen, args.delta_definition)

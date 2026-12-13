@@ -128,12 +128,18 @@ def main():
     p.add_argument("--steps", type=int, default=40000)
     p.add_argument("--checkpoint-steps", type=int, default=4000)
     p.add_argument("--frame-stride-steps", type=int, default=40)
+    p.add_argument("--checkpoint", type=Path, default=CHECKPOINT,
+                   help="LiTEN-FF checkpoint for solute intramolecular forces")
+    p.add_argument("--hybrid-only", action="store_true",
+                   help="Run the mixed solute-LiTEN-FF trajectory")
+    p.add_argument("--threads", type=int, default=4, help="Threads per OpenMM CPU context")
     p.add_argument("--resume", action="store_true")
     args = p.parse_args()
-    if os.geteuid() == 0 or min(args.steps, args.checkpoint_steps, args.frame_stride_steps) < 1 or args.seed < 0:
+    if os.geteuid() == 0 or min(args.steps, args.checkpoint_steps, args.frame_stride_steps, args.threads) < 1 or args.seed < 0:
         p.error("Run as a regular user with positive step counts and a nonnegative seed")
     system_path = BASE/"system"/"system.xml"
     source = args.source.resolve()
+    checkpoint = args.checkpoint.resolve()
     data = source.read_bytes()
     state = XmlSerializer.deserialize(data.decode())
     system = XmlSerializer.deserialize(system_path.read_text())
@@ -157,10 +163,13 @@ def main():
     torsions = json.loads((BASE/"replicas_5ns"/"analysis"/"summary.json").read_text())["torsions_atom_indices_zero_based"]
     out = args.output
     settings = {"source": str(source), "source_sha256": hashlib.sha256(data).hexdigest(),
-                "checkpoint": str(CHECKPOINT), "system": str(system_path), "bias_taper_width_A": .2,
+                "checkpoint": str(checkpoint), "system": str(system_path), "bias_taper_width_A": .2,
                 "steps": args.steps, "checkpoint_steps": args.checkpoint_steps, "frame_stride_steps": args.frame_stride_steps,
                 "dt_ps": DT_PS, "pme_tolerance": PME_TOL, "temperature_K": TEMPERATURE, "thermostat_tau_ps": TAU_PS,
                 "thermostat": "stochastic velocity rescaling", "seed": args.seed, "ml_device": args.device}
+    if args.hybrid_only or checkpoint != CHECKPOINT or args.threads != 4:
+        settings.update(checkpoint_sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest(),
+                        hybrid_only=args.hybrid_only, openmm_threads=args.threads)
     out.mkdir(exist_ok=args.resume)
     with (out/"run.lock").open("a") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -169,7 +178,8 @@ def main():
                 raise ValueError("Restart settings differ from the saved run")
         else:
             (out/"settings.json").write_text(json.dumps(settings,indent=2)+"\n")
-        calc = WetPotential(system,elements,state.getPositions(),DT_PS,4,args.device)
+        calc = WetPotential(system, elements, state.getPositions(), DT_PS, args.threads, args.device,
+                            checkpoint=checkpoint)
         calc.full.applyConstraints(TOL)
         x = coordinates(calc.full)
         calc.full.setVelocities(state.getVelocities())
@@ -177,7 +187,8 @@ def main():
         vel = calc.full.getState(getVelocities=True).getVelocities(asNumpy=True).value_in_unit(VELOCITY)
         vel -= np.average(vel,axis=0,weights=mass[:,0])
         if not (out/"audit.json").is_file():
-            ref = WetPotential(system,elements,x*LENGTH,DT_PS,4,"cpu","Reference")
+            ref = WetPotential(system, elements, x*LENGTH, DT_PS, args.threads, "cpu", "Reference",
+                               checkpoint=checkpoint)
             ref.ml.model.double()
             ref.ml.dtype = torch.float64
             dtype = torch.get_default_dtype()
@@ -188,10 +199,11 @@ def main():
                 torch.set_default_dtype(dtype)
             del ref
             (out/"audit.json").write_text(json.dumps(report,indent=2)+"\n")
-        stepper = ConstrainedStepper(system,DT_PS,4)
-        for model in ("hybrid","charmm"):
+        stepper = ConstrainedStepper(system, DT_PS, args.threads)
+        models = ("hybrid",) if args.hybrid_only else ("hybrid", "charmm")
+        for model in models:
             run_model(out/model,calc,stepper,x,vel,mass,torsions,box,oxygens,constraints,settings,model=="hybrid")
-        print("Both NVT trajectories complete",flush=True)
+        print(f"NVT complete for {', '.join(models)}", flush=True)
 
 
 if __name__ == "__main__":

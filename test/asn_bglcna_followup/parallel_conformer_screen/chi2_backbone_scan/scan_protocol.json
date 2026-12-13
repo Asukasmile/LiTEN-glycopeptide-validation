@@ -1,0 +1,39 @@
+{
+  "method": "GFN2-xTB constrained optimization",
+  "dft_reference": "PBE0-D3(BJ)/def2-TZVP, gas phase, fixed geometry",
+  "delta_definition": "chi2 85 degrees minus 0 degrees on the same frozen backbone",
+  "frozen_backbone_atoms_zero_based": [
+    0,
+    4,
+    5,
+    6,
+    8,
+    17,
+    18,
+    19,
+    21,
+    27,
+    28,
+    29,
+    31,
+    41,
+    42,
+    43,
+    45
+  ],
+  "fixed_dihedrals": [
+    "phi",
+    "psi",
+    "asn_chi1"
+  ],
+  "targets_chi2_deg": [
+    0,
+    30,
+    60,
+    85
+  ],
+  "dft_endpoint_angles_deg": [
+    0,
+    85
+  ]
+}

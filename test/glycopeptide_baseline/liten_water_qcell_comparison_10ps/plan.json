@@ -1,0 +1,62 @@
+{
+  "starts": {
+    "negative_phi_gauche": {
+      "source": "glycopeptide_baseline/liten_water_nvt_10ps_gauche_repeats/gauche_02_initial_state.xml",
+      "source_frame_zero_based": null,
+      "source_sha256": "ae3019f1308e7c4f4507f7a79d1a7d9d1e9b3ff0699a12ba1a26816aca62e304",
+      "initial_state": "glycopeptide_baseline/liten_water_qcell_comparison_10ps/starts/negative_phi_gauche.xml",
+      "initial_state_sha256": "47c72eae02c38b4cffe770a6120718922b7fde06401864e1e640110f98740162",
+      "torsions_deg": {
+        "phi": -79.63404512637672,
+        "asn_chi1": -76.48000051978887,
+        "asn_chi2": -3.2034126296282057
+      },
+      "velocity_seed": 22901,
+      "thermostat_seed": 22902
+    },
+    "negative_phi_trans": {
+      "source": "glycopeptide_baseline/replicas_20ns/replica_02/final_state.xml",
+      "source_frame_zero_based": null,
+      "source_sha256": "5086f75d667719f2721b9ceff80fc17ed1174411b3ecc411244f42d74ea002e3",
+      "initial_state": "glycopeptide_baseline/liten_water_qcell_comparison_10ps/starts/negative_phi_trans.xml",
+      "initial_state_sha256": "a10d3742ae87e0cfcf2f31044e5be2782d76ef8e2e1b323a3d05d2d6c7148825",
+      "torsions_deg": {
+        "phi": -70.87474599806458,
+        "asn_chi1": -166.72954374544216,
+        "asn_chi2": 53.13658919760499
+      },
+      "velocity_seed": 22911,
+      "thermostat_seed": 22912
+    },
+    "positive_phi": {
+      "source": "glycopeptide_baseline/replicas_20ns/replica_03/block_02950_03000_ps/trajectory.dcd",
+      "source_frame_zero_based": 9,
+      "source_sha256": "a5063d3a48e528d89174df0e09f5616bf0438e151c8ea798479fcee1dbd1d97c",
+      "initial_state": "glycopeptide_baseline/liten_water_qcell_comparison_10ps/starts/positive_phi.xml",
+      "initial_state_sha256": "599b6a24b2c60796c57febd4d1a599a590ddc61a3a501fdbaf8ec4127c740031",
+      "torsions_deg": {
+        "phi": 55.90367360416979,
+        "asn_chi1": -59.003016987983806,
+        "asn_chi2": 18.28206115024608
+      },
+      "velocity_seed": 22921,
+      "thermostat_seed": 22922
+    }
+  },
+  "checkpoints": {
+    "pretrained": {
+      "path": "../checkpoints/LiTEN_SPICE.model",
+      "sha256": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45"
+    },
+    "qcell_finetuned": {
+      "path": "qcell_pair_relative/best.pt",
+      "sha256": "90ee4009a19ecdf348bd09247d46022729e7c6d95b8d9704a9f9e5e6c06374c5"
+    }
+  },
+  "steps": 40000,
+  "dt_ps": 0.00025,
+  "checkpoint_steps": 1000,
+  "frame_stride_steps": 40,
+  "openmm_threads": 4,
+  "device": "cuda"
+}

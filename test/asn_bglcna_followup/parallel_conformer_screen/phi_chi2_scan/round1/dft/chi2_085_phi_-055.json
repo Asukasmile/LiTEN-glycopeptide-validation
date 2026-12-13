@@ -1,0 +1,10 @@
+{
+  "frame": "chi2_085_phi_-055",
+  "basis": "def2-tzvp",
+  "pbe0_hartree": -2015.7961314257045,
+  "d3bj_hartree": -0.08702859628555736,
+  "total_hartree": -2015.88316002199,
+  "threads": 10,
+  "memory_mb": 33000,
+  "coordinates_sha256": "4d1435a1f3f48d261dc8e397e2ff87ecfbaba289857dd09deeceecb66d56e078"
+}

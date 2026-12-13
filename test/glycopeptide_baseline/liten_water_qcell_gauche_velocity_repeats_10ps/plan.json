@@ -1,0 +1,54 @@
+{
+  "starts": {
+    "velocity_repeat_01": {
+      "source": "glycopeptide_baseline/liten_water_qcell_comparison_10ps/starts/negative_phi_gauche.xml",
+      "source_frame_zero_based": null,
+      "source_sha256": "47c72eae02c38b4cffe770a6120718922b7fde06401864e1e640110f98740162",
+      "initial_state": "glycopeptide_baseline/liten_water_qcell_gauche_velocity_repeats_10ps/starts/velocity_repeat_01.xml",
+      "initial_state_sha256": "d4dbed2e3fb2b4f80483cf32bbc5dfcd576be4d17a5f980e3a89e343e90a9b43",
+      "torsions_deg": {
+        "phi": -79.63404512637672,
+        "asn_chi1": -76.48000051978887,
+        "asn_chi2": -3.2034126296282057
+      },
+      "velocity_seed": 22931,
+      "thermostat_seed": 22932
+    },
+    "velocity_repeat_02": {
+      "source": "glycopeptide_baseline/liten_water_qcell_comparison_10ps/starts/negative_phi_gauche.xml",
+      "source_frame_zero_based": null,
+      "source_sha256": "47c72eae02c38b4cffe770a6120718922b7fde06401864e1e640110f98740162",
+      "initial_state": "glycopeptide_baseline/liten_water_qcell_gauche_velocity_repeats_10ps/starts/velocity_repeat_02.xml",
+      "initial_state_sha256": "c5d1e05b200ece8cdcb4d3b03619ae6562b4df87ca9c7bfce1dea870472adabb",
+      "torsions_deg": {
+        "phi": -79.63404512637672,
+        "asn_chi1": -76.48000051978887,
+        "asn_chi2": -3.2034126296282057
+      },
+      "velocity_seed": 22941,
+      "thermostat_seed": 22942
+    }
+  },
+  "checkpoints": {
+    "pretrained": {
+      "path": "../checkpoints/LiTEN_SPICE.model",
+      "sha256": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45"
+    },
+    "qcell_finetuned": {
+      "path": "qcell_pair_relative/best.pt",
+      "sha256": "90ee4009a19ecdf348bd09247d46022729e7c6d95b8d9704a9f9e5e6c06374c5"
+    }
+  },
+  "steps": 40000,
+  "dt_ps": 0.00025,
+  "checkpoint_steps": 1000,
+  "frame_stride_steps": 40,
+  "openmm_threads": 4,
+  "device": "cuda",
+  "reference": {
+    "directory": "glycopeptide_baseline/liten_water_qcell_comparison_10ps",
+    "start": "negative_phi_gauche",
+    "original_velocity_seed": 22901,
+    "original_thermostat_seed": 22902
+  }
+}

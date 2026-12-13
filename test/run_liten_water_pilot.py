@@ -90,7 +90,8 @@ def energy_force(context):
 
 
 class WetPotential:
-    def __init__(self, system, elements, positions, dt, threads, device, mm_platform="CPU"):
+    def __init__(self, system, elements, positions, dt, threads, device, mm_platform="CPU", *,
+                 checkpoint=CHECKPOINT):
         self.nsolute = len(elements)
         platform = Platform.getPlatformByName(mm_platform)
         options = {"Threads": str(threads), "DeterministicForces": "true"} if mm_platform == "CPU" else {}
@@ -109,7 +110,7 @@ class WetPotential:
         self.solute.getState(getEnergy=True)
         if tuple(stripped_nb.getPMEParametersInContext(self.solute)) != self.pme:
             raise ValueError("The two PME grids differ")
-        self.ml = Potential(elements, .2, device)
+        self.ml = Potential(elements, .2, device, checkpoint=checkpoint)
 
     def evaluate(self, xyz, hybrid):
         self.full.setPositions(xyz)

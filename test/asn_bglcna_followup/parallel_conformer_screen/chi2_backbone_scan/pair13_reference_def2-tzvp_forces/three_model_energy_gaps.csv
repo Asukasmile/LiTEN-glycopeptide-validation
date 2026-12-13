@@ -1,0 +1,4 @@
+pair,delta_definition,model,dft_gap_kcal_mol,model_gap_kcal_mol,signed_error_kcal_mol,absolute_error_kcal_mol,ordering_agrees
+13,chi2 85 degrees minus 0 degrees on the same frozen backbone,charmm_gas,6.684927687141888,7.883721366487016,1.198793679345128,1.198793679345128,True
+13,chi2 85 degrees minus 0 degrees on the same frozen backbone,pretrained_smoothed,6.684927687141888,6.5445362164155085,-0.1403914707263798,0.1403914707263798,True
+13,chi2 85 degrees minus 0 degrees on the same frozen backbone,pair_relative,6.684927687141888,6.3763746695240116,-0.3085530176178768,0.3085530176178768,True

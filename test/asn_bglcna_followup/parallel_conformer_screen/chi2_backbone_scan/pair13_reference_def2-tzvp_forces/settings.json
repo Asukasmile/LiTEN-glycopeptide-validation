@@ -1,0 +1,17 @@
+{
+  "frames": [
+    "pair13_lower",
+    "pair13_higher"
+  ],
+  "source_xyz": "asn_bglcna_followup/parallel_conformer_screen/chi2_backbone_scan/glycopeptide_qm_candidates.xyz",
+  "source_sha256": "66fbdfc33fc714df7b855de20f5b29d4c1a942fe98a619a6df048eec80f123b2",
+  "basis": "def2-tzvp",
+  "threads_per_job": 12,
+  "pyscf_memory_mb_per_job": 60000,
+  "method": "PBE0-D3(BJ)/def2-TZVP (density fitting, pairwise D3, gas phase, fixed geometry)",
+  "submitted_utc": "2026-12-11T04:21:15.921751+00:00",
+  "force_unit": "kcal/mol/angstrom",
+  "grid_response": true,
+  "auxiliary_basis_response": true,
+  "delta_definition": "chi2 85 degrees minus 0 degrees on the same frozen backbone"
+}
