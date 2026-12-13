@@ -1,0 +1,12 @@
+{
+  "unique_coordinates_verified": 31,
+  "minimum_pairwise_heavy_RMSD_A": 0.8837741776616244,
+  "min_RMSD_to_prior_diagnostic_A": 0.8386045219513627,
+  "A_structures_reused_by_B": 7,
+  "B_endpoints_filled_from_A": 11,
+  "B_backbone_RMSD_A_range": [
+    0.2089479154330499,
+    0.6392772454406945
+  ],
+  "cross_replica_pairs": 7
+}

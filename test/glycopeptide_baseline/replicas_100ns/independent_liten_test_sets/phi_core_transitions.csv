@@ -1,0 +1,4 @@
+cutoff_ns,replica,angle,time_ps,state_from,state_to
+100,replica_01,linkage_phi,66950,negative,positive
+100,replica_01,linkage_phi,78470,positive,negative
+100,replica_03,linkage_phi,6855,positive,negative

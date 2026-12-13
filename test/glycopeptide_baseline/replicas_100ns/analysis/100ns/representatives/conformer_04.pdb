@@ -1,0 +1,110 @@
+REMARK   1 CREATED WITH OPENMM 8.2, 2026-12-13
+ATOM      1  CAY ASN A   1       7.496   3.388  25.123  1.00  0.00           C  
+ATOM      2  HY1 ASN A   1       8.453   3.160  25.638  1.00  0.00           H  
+ATOM      3  HY2 ASN A   1       6.931   2.432  25.111  1.00  0.00           H  
+ATOM      4  HY3 ASN A   1       6.892   4.072  25.758  1.00  0.00           H  
+ATOM      5  CY  ASN A   1       7.820   3.767  23.725  1.00  0.00           C  
+ATOM      6  OY  ASN A   1       8.460   2.984  23.023  1.00  0.00           O  
+ATOM      7  N   ASN A   1       7.500   5.009  23.415  1.00  0.00           N  
+ATOM      8  H   ASN A   1       7.279   5.644  24.152  1.00  0.00           H  
+ATOM      9  CA  ASN A   1       8.026   5.646  22.197  1.00  0.00           C  
+ATOM     10  HA  ASN A   1       8.418   4.943  21.477  1.00  0.00           H  
+ATOM     11  CB  ASN A   1       6.919   6.500  21.511  1.00  0.00           C  
+ATOM     12  HB3 ASN A   1       6.554   7.244  22.251  1.00  0.00           H  
+ATOM     13  HB2 ASN A   1       7.267   6.833  20.509  1.00  0.00           H  
+ATOM     14  CG  ASN A   1       5.754   5.545  21.229  1.00  0.00           C  
+ATOM     15  OD1 ASN A   1       4.849   5.487  22.050  1.00  0.00           O  
+ATOM     16  ND2 ASN A   1       5.644   4.842  20.058  1.00  0.00           N  
+ATOM     17 HD22 ASN A   1       4.779   4.350  20.106  1.00  0.00           H  
+ATOM     18  C   ASN A   1       9.262   6.495  22.425  1.00  0.00           C  
+ATOM     19  O   ASN A   1       9.305   7.202  23.436  1.00  0.00           O  
+ATOM     20  N   ALA A   2      10.311   6.326  21.579  1.00  0.00           N  
+ATOM     21  H   ALA A   2      10.244   5.717  20.792  1.00  0.00           H  
+ATOM     22  CA  ALA A   2      11.476   7.186  21.558  1.00  0.00           C  
+ATOM     23  HA  ALA A   2      11.453   7.865  22.397  1.00  0.00           H  
+ATOM     24  CB  ALA A   2      12.785   6.395  21.353  1.00  0.00           C  
+ATOM     25  HB1 ALA A   2      12.992   5.623  22.125  1.00  0.00           H  
+ATOM     26  HB2 ALA A   2      13.623   7.109  21.206  1.00  0.00           H  
+ATOM     27  HB3 ALA A   2      12.582   5.612  20.591  1.00  0.00           H  
+ATOM     28  C   ALA A   2      11.311   8.123  20.398  1.00  0.00           C  
+ATOM     29  O   ALA A   2      10.658   7.765  19.357  1.00  0.00           O  
+ATOM     30  N   THR A   3      11.919   9.276  20.449  1.00  0.00           N  
+ATOM     31  H   THR A   3      12.410   9.575  21.264  1.00  0.00           H  
+ATOM     32  CA  THR A   3      11.705  10.516  19.608  1.00  0.00           C  
+ATOM     33  HA  THR A   3      10.691  10.509  19.235  1.00  0.00           H  
+ATOM     34  CB  THR A   3      11.963  11.849  20.452  1.00  0.00           C  
+ATOM     35  HB  THR A   3      11.219  11.770  21.273  1.00  0.00           H  
+ATOM     36  OG1 THR A   3      11.886  13.025  19.623  1.00  0.00           O  
+ATOM     37  HG1 THR A   3      11.636  13.758  20.190  1.00  0.00           H  
+ATOM     38  CG2 THR A   3      13.331  11.868  21.128  1.00  0.00           C  
+ATOM     39 HG21 THR A   3      13.287  11.175  21.995  1.00  0.00           H  
+ATOM     40 HG22 THR A   3      13.486  12.876  21.569  1.00  0.00           H  
+ATOM     41 HG23 THR A   3      14.156  11.571  20.445  1.00  0.00           H  
+ATOM     42  C   THR A   3      12.441  10.431  18.231  1.00  0.00           C  
+ATOM     43  O   THR A   3      13.510   9.828  18.220  1.00  0.00           O  
+ATOM     44  NT  THR A   3      11.884  11.021  17.126  1.00  0.00           N  
+ATOM     45  HNT THR A   3      11.020  11.515  17.173  1.00  0.00           H  
+ATOM     46  CAT THR A   3      12.314  10.744  15.771  1.00  0.00           C  
+ATOM     47  HM1 THR A   3      12.217   9.663  15.534  1.00  0.00           H  
+ATOM     48  HM2 THR A   3      13.371  11.084  15.755  1.00  0.00           H  
+ATOM     49  HM3 THR A   3      11.752  11.383  15.056  1.00  0.00           H  
+TER      50      THR A   3
+HETATM   51  C1  NAG B   1       6.454   4.978  18.894  1.00  0.00           C  
+HETATM   52  H1  NAG B   1       7.532   4.817  19.107  1.00  0.00           H  
+HETATM   53  C5  NAG B   1       7.352   6.675  17.464  1.00  0.00           C  
+HETATM   54  H5  NAG B   1       8.195   6.549  18.177  1.00  0.00           H  
+HETATM   55  O5  NAG B   1       6.272   6.311  18.351  1.00  0.00           O  
+HETATM   56  C2  NAG B   1       6.120   4.024  17.721  1.00  0.00           C  
+HETATM   57  H2  NAG B   1       5.124   4.251  17.284  1.00  0.00           H  
+HETATM   58  N   NAG B   1       6.177   2.593  18.173  1.00  0.00           N  
+HETATM   59  HN  NAG B   1       6.877   2.381  18.850  1.00  0.00           H  
+HETATM   60  C   NAG B   1       5.259   1.696  17.781  1.00  0.00           C  
+HETATM   61  O   NAG B   1       4.379   1.887  16.917  1.00  0.00           O  
+HETATM   62  CT  NAG B   1       5.313   0.299  18.376  1.00  0.00           C  
+HETATM   63  HT1 NAG B   1       6.330   0.139  18.796  1.00  0.00           H  
+HETATM   64  HT2 NAG B   1       4.507   0.146  19.124  1.00  0.00           H  
+HETATM   65  HT3 NAG B   1       5.018  -0.378  17.546  1.00  0.00           H  
+HETATM   66  C3  NAG B   1       7.120   4.277  16.561  1.00  0.00           C  
+HETATM   67  H3  NAG B   1       8.087   4.019  17.042  1.00  0.00           H  
+HETATM   68  O3  NAG B   1       6.817   3.490  15.387  1.00  0.00           O  
+HETATM   69  HO3 NAG B   1       5.859   3.438  15.371  1.00  0.00           H  
+HETATM   70  C4  NAG B   1       7.248   5.739  16.263  1.00  0.00           C  
+HETATM   71  H4  NAG B   1       6.273   5.988  15.792  1.00  0.00           H  
+HETATM   72  O4  NAG B   1       8.324   5.981  15.354  1.00  0.00           O  
+HETATM   73  HO4 NAG B   1       8.046   6.649  14.723  1.00  0.00           H  
+HETATM   74  C6  NAG B   1       7.241   8.178  17.127  1.00  0.00           C  
+HETATM   75  H61 NAG B   1       8.155   8.562  16.624  1.00  0.00           H  
+HETATM   76  H62 NAG B   1       7.174   8.806  18.041  1.00  0.00           H  
+HETATM   77  O6  NAG B   1       6.127   8.450  16.252  1.00  0.00           O  
+HETATM   78  HO6 NAG B   1       5.854   9.353  16.427  1.00  0.00           H  
+TER      79      NAG B   1
+CONECT   16   51
+CONECT   51   16   52   55   56
+CONECT   52   51
+CONECT   53   54   74   55   70
+CONECT   54   53
+CONECT   55   51   53
+CONECT   56   51   57   58   66
+CONECT   57   56
+CONECT   58   56   59   60
+CONECT   59   58
+CONECT   60   58   61   62
+CONECT   61   60
+CONECT   62   60   63   64   65
+CONECT   63   62
+CONECT   64   62
+CONECT   65   62
+CONECT   66   56   67   68   70
+CONECT   67   66
+CONECT   68   66   69
+CONECT   69   68
+CONECT   70   53   66   71   72
+CONECT   71   70
+CONECT   72   70   73
+CONECT   73   72
+CONECT   74   53   75   76   77
+CONECT   75   74
+CONECT   76   74
+CONECT   77   74   78
+CONECT   78   77
+END

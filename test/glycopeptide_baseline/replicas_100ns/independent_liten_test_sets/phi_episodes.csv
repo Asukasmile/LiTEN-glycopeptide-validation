@@ -1,0 +1,7 @@
+replica,phi_episode,phi_sign,first_core_ps,last_interval_ps,span_ps,left_censored,right_censored
+replica_01,1,negative,505,66945,66445,True,False
+replica_01,2,positive,66950,78465,11520,False,False
+replica_01,3,negative,78470,100000,21535,False,True
+replica_02,1,negative,505,100000,99500,True,True
+replica_03,1,positive,505,6850,6350,True,False
+replica_03,2,negative,6855,100000,93150,False,True

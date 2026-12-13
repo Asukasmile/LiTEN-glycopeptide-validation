@@ -1,0 +1,36 @@
+{
+  "burn_in_ps": 500,
+  "stride_ps": 5,
+  "minimum_visit_core_time_ps": 50,
+  "bridged_intermediate_gap_ps": 100,
+  "separated_visit_interval_ps": 1000,
+  "minimum_prior_distance_A": 0.2,
+  "minimum_selected_distance_A": 0.3,
+  "pair_tier_columns": [
+    "psi_max_deg",
+    "other_link_angle_max_deg",
+    "backbone_RMSD_max_A",
+    "backbone_torsion_rms_max_deg",
+    "max_backbone_torsion_gap_deg"
+  ],
+  "pair_tier_limits": {
+    "preferred": [
+      12.0,
+      18.0,
+      0.65,
+      20.0,
+      36.0
+    ],
+    "broader": [
+      18.0,
+      25.0,
+      0.8,
+      28.0,
+      50.0
+    ]
+  },
+  "source": "glycopeptide_baseline/replicas_100ns/analysis/100ns",
+  "dataset_A": 24,
+  "dataset_B_pairs": 9,
+  "unique_coordinates": 31
+}

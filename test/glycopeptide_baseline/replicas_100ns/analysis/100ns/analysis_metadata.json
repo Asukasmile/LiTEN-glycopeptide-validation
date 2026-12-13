@@ -1,0 +1,278 @@
+{
+  "ns_per_replica": 100,
+  "frame_interval_ps": 5,
+  "analysis_burn_in_ps": 500,
+  "validated_frames": 60000,
+  "frames_after_burn_in": 59700,
+  "validated_blocks_per_replica": 2000,
+  "torsion_indices_zero_based": {
+    "linkage_phi": [
+      53,
+      49,
+      15,
+      13
+    ],
+    "linkage_psi": [
+      49,
+      15,
+      13,
+      10
+    ],
+    "asn_chi1": [
+      6,
+      8,
+      10,
+      13
+    ],
+    "asn_chi2": [
+      8,
+      10,
+      13,
+      14
+    ],
+    "asn_backbone_phi": [
+      4,
+      6,
+      8,
+      17
+    ],
+    "asn_backbone_psi": [
+      6,
+      8,
+      17,
+      19
+    ],
+    "ala_backbone_phi": [
+      17,
+      19,
+      21,
+      27
+    ],
+    "ala_backbone_psi": [
+      19,
+      21,
+      27,
+      29
+    ],
+    "thr_backbone_phi": [
+      27,
+      29,
+      31,
+      41
+    ],
+    "thr_backbone_psi": [
+      29,
+      31,
+      41,
+      43
+    ],
+    "thr_chi1": [
+      29,
+      31,
+      33,
+      35
+    ],
+    "sugar_hydroxymethyl": [
+      53,
+      51,
+      72,
+      75
+    ],
+    "sugar_acetamide": [
+      49,
+      54,
+      56,
+      58
+    ]
+  },
+  "n_representative_conformers": 28,
+  "ring_order_zero_based": [
+    53,
+    49,
+    54,
+    64,
+    68,
+    51
+  ],
+  "PCA_explained_variance": [
+    0.2435217567753085,
+    0.13886557341463673
+  ],
+  "dihedral_clustering": "K-means on unweighted sine/cosine pairs, 300 time-stratified training frames per replica",
+  "RMSD_clustering": "Exact optimal heavy-atom RMSD and average linkage, same training frame subset",
+  "reported_cluster_ids": "Shared model fit at the latest available milestone, all cutoffs assigned to this model",
+  "uncertainty": "Initial positive monotone autocorrelation pairs and nonoverlapping block bootstrap with width at least 1 ns or twice g, limited to four blocks minimum",
+  "platform_migrations": {
+    "replica_01": {
+      "boundary_ps": 21300,
+      "previous_platform": "CPU",
+      "new_platform": "OpenCL",
+      "device_index": "2",
+      "device_name": "NVIDIA A800 80GB PCIe",
+      "precision": "mixed",
+      "openmm_version": "8.2",
+      "integrator_seed": 106201,
+      "barostat_seed": 106202,
+      "phase_space_errors": {
+        "position_max_error_nm": 1.9107865583123385e-06,
+        "velocity_max_error_nm_ps": 0.0,
+        "box_max_error_nm": 0.0
+      },
+      "cpu_audit": {
+        "step": 10650000,
+        "time_ps": 21300.00000342188,
+        "observables": {
+          "phi_deg": -66.74121920997145,
+          "psi_deg": 14.117098738874132,
+          "C1_ND2_A": 1.4398629677015635,
+          "potential_kj_mol": -24950.312543290536,
+          "box_volume_nm3": 18.550283389647344
+        },
+        "absolute_errors": {
+          "phi_deg": 0.0,
+          "psi_deg": 0.0,
+          "C1_ND2_A": 0.0,
+          "potential_kj_mol": 0.0005741119384765625,
+          "box_volume_nm3": 0.0
+        }
+      },
+      "opencl_audit": {
+        "step": 10650000,
+        "time_ps": 21300.00000342188,
+        "observables": {
+          "phi_deg": -66.74126074066139,
+          "psi_deg": 14.117144707557179,
+          "C1_ND2_A": 1.4398627279029885,
+          "potential_kj_mol": -24950.33563140803,
+          "box_volume_nm3": 18.550283389647344
+        },
+        "absolute_errors": {
+          "phi_deg": 4.153068994128262e-05,
+          "psi_deg": 4.596868305384305e-05,
+          "C1_ND2_A": 2.397985749968967e-07,
+          "potential_kj_mol": 0.02366222943237517,
+          "box_volume_nm3": 0.0
+        }
+      },
+      "rng_note": "Coordinates, velocities and box were transferred; OpenCL uses new distinct Langevin and barostat seeds.",
+      "cpu_checkpoint": "glycopeptide_baseline/replicas_100ns/replica_01/block_21250_21300_ps/checkpoint.chk",
+      "cpu_checkpoint_sha256": "904ea82c9399142e7a9bc375b2ea500bcaa96d31dbdb5a15b9fa9a51c0c08619",
+      "cpu_boundary_state_sha256": "0fa547daf19c55c97769111ca4eed483b0ddc0ceec2c158001f5462dc11b1a27",
+      "opencl_checkpoint_sha256": "ba72689aaf42a999708482c4eb5a58f73de61950132bbbdc67acfeb3db69f040"
+    },
+    "replica_02": {
+      "boundary_ps": 21250,
+      "previous_platform": "CPU",
+      "new_platform": "OpenCL",
+      "device_index": "2",
+      "device_name": "NVIDIA A800 80GB PCIe",
+      "precision": "mixed",
+      "openmm_version": "8.2",
+      "integrator_seed": 106202,
+      "barostat_seed": 106203,
+      "phase_space_errors": {
+        "position_max_error_nm": 1.0863126149729396e-06,
+        "velocity_max_error_nm_ps": 0.0,
+        "box_max_error_nm": 0.0
+      },
+      "cpu_audit": {
+        "step": 10625000,
+        "time_ps": 21250.000003411693,
+        "observables": {
+          "phi_deg": -74.34641287870022,
+          "psi_deg": 6.4745717434915075,
+          "C1_ND2_A": 1.4154119066918596,
+          "potential_kj_mol": -24985.712667461943,
+          "box_volume_nm3": 18.264228368695388
+        },
+        "absolute_errors": {
+          "phi_deg": 0.0,
+          "psi_deg": 0.0,
+          "C1_ND2_A": 0.0,
+          "potential_kj_mol": 0.00031280517578125,
+          "box_volume_nm3": 0.0
+        }
+      },
+      "opencl_audit": {
+        "step": 10625000,
+        "time_ps": 21250.000003411693,
+        "observables": {
+          "phi_deg": -74.34641287870114,
+          "psi_deg": 6.47457174349248,
+          "C1_ND2_A": 1.4154119066920192,
+          "potential_kj_mol": -24985.72061077693,
+          "box_volume_nm3": 18.264228368695388
+        },
+        "absolute_errors": {
+          "phi_deg": 9.094947017729282e-13,
+          "psi_deg": 9.663381206337363e-13,
+          "C1_ND2_A": 1.596500709410975e-13,
+          "potential_kj_mol": 0.008256120163423475,
+          "box_volume_nm3": 0.0
+        }
+      },
+      "rng_note": "Coordinates, velocities and box were transferred; OpenCL uses new distinct Langevin and barostat seeds.",
+      "cpu_checkpoint": "glycopeptide_baseline/replicas_100ns/replica_02/block_21200_21250_ps/checkpoint.chk",
+      "cpu_checkpoint_sha256": "f7160881787a7ea0bb4fb6952234e5a8ca5f8ff3251c94003b06ce52827c2e1b",
+      "cpu_boundary_state_sha256": "73390d2ca85ed92d879139d58e160327cbd0b406f3360d2f2868b3e80183f10a",
+      "opencl_checkpoint_sha256": "0bd6947e2635444b767b7c2be82e88abff46e73dd6deb5712840dc9f9f8c260f"
+    },
+    "replica_03": {
+      "boundary_ps": 27900,
+      "previous_platform": "CPU",
+      "new_platform": "OpenCL",
+      "device_index": "2",
+      "device_name": "NVIDIA A800 80GB PCIe",
+      "precision": "mixed",
+      "openmm_version": "8.2",
+      "integrator_seed": 106203,
+      "barostat_seed": 106204,
+      "phase_space_errors": {
+        "position_max_error_nm": 1.9343833628227003e-06,
+        "velocity_max_error_nm_ps": 0.0,
+        "box_max_error_nm": 0.0
+      },
+      "cpu_audit": {
+        "step": 13950000,
+        "time_ps": 27900.000004766476,
+        "observables": {
+          "phi_deg": -76.83427856280701,
+          "psi_deg": 3.2149483592058727,
+          "C1_ND2_A": 1.4233833962117854,
+          "potential_kj_mol": -25135.643914036315,
+          "box_volume_nm3": 18.386820963110864
+        },
+        "absolute_errors": {
+          "phi_deg": 0.0,
+          "psi_deg": 0.0,
+          "C1_ND2_A": 0.0,
+          "potential_kj_mol": 0.0004482269287109375,
+          "box_volume_nm3": 0.0
+        }
+      },
+      "opencl_audit": {
+        "step": 13950000,
+        "time_ps": 27900.000004766476,
+        "observables": {
+          "phi_deg": -76.83427856280649,
+          "psi_deg": 3.2149483592045187,
+          "C1_ND2_A": 1.4233833962117823,
+          "potential_kj_mol": -25135.660337011344,
+          "box_volume_nm3": 18.386820963110864
+        },
+        "absolute_errors": {
+          "phi_deg": 5.115907697472721e-13,
+          "psi_deg": 1.3642420526593924e-12,
+          "C1_ND2_A": 3.1086244689504383e-15,
+          "potential_kj_mol": 0.016871201958565507,
+          "box_volume_nm3": 0.0
+        }
+      },
+      "rng_note": "Coordinates, velocities and box were transferred; OpenCL uses new distinct Langevin and barostat seeds.",
+      "cpu_checkpoint": "glycopeptide_baseline/replicas_100ns/replica_03/block_27850_27900_ps/checkpoint.chk",
+      "cpu_checkpoint_sha256": "3ed9d3669fb3335728705ffe60a08c0a58848cbf160cb2da7e9450f433057213",
+      "cpu_boundary_state_sha256": "e30beac9608f694193534598a930f89bf652e956e38272d34ae96fc249b2ea14",
+      "opencl_checkpoint_sha256": "a64561ed204db10c2112cde5950a94beda97331772a9a7b419d45cdb1b659024"
+    }
+  }
+}
