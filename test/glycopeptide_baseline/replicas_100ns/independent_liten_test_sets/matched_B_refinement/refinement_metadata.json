@@ -1,0 +1,306 @@
+{
+  "angle_and_local_geometry_atoms": {
+    "linkage_phi": [
+      "BGLCNA4_O5",
+      "BGLCNA4_C1",
+      "ASN1_ND2",
+      "ASN1_CG"
+    ],
+    "linkage_psi": [
+      "BGLCNA4_C1",
+      "ASN1_ND2",
+      "ASN1_CG",
+      "ASN1_CB"
+    ],
+    "asn_chi1": [
+      "ASN1_N",
+      "ASN1_CA",
+      "ASN1_CB",
+      "ASN1_CG"
+    ],
+    "asn_chi2": [
+      "ASN1_CA",
+      "ASN1_CB",
+      "ASN1_CG",
+      "ASN1_OD1"
+    ],
+    "asn_backbone_phi": [
+      "ASN1_CY",
+      "ASN1_N",
+      "ASN1_CA",
+      "ASN1_C"
+    ],
+    "asn_backbone_psi": [
+      "ASN1_N",
+      "ASN1_CA",
+      "ASN1_C",
+      "ALA2_N"
+    ],
+    "ala_backbone_phi": [
+      "ASN1_C",
+      "ALA2_N",
+      "ALA2_CA",
+      "ALA2_C"
+    ],
+    "ala_backbone_psi": [
+      "ALA2_N",
+      "ALA2_CA",
+      "ALA2_C",
+      "THR3_N"
+    ],
+    "thr_backbone_phi": [
+      "ALA2_C",
+      "THR3_N",
+      "THR3_CA",
+      "THR3_C"
+    ],
+    "thr_backbone_psi": [
+      "THR3_N",
+      "THR3_CA",
+      "THR3_C",
+      "THR3_NT"
+    ],
+    "thr_chi1": [
+      "THR3_N",
+      "THR3_CA",
+      "THR3_CB",
+      "THR3_OG1"
+    ],
+    "sugar_hydroxymethyl": [
+      "BGLCNA4_O5",
+      "BGLCNA4_C5",
+      "BGLCNA4_C6",
+      "BGLCNA4_O6"
+    ],
+    "sugar_acetamide": [
+      "BGLCNA4_C1",
+      "BGLCNA4_C2",
+      "BGLCNA4_N",
+      "BGLCNA4_C"
+    ],
+    "linkage_amide_CB_CG_ND2_C1": [
+      "ASN1_CB",
+      "ASN1_CG",
+      "ASN1_ND2",
+      "BGLCNA4_C1"
+    ],
+    "omega_Ac_Asn": [
+      "ASN1_CAY",
+      "ASN1_CY",
+      "ASN1_N",
+      "ASN1_CA"
+    ],
+    "omega_Asn_Ala": [
+      "ASN1_CA",
+      "ASN1_C",
+      "ALA2_N",
+      "ALA2_CA"
+    ],
+    "omega_Ala_Thr": [
+      "ALA2_CA",
+      "ALA2_C",
+      "THR3_N",
+      "THR3_CA"
+    ],
+    "omega_Thr_NHMe": [
+      "THR3_CA",
+      "THR3_C",
+      "THR3_NT",
+      "THR3_CAT"
+    ],
+    "thr_hydroxyl": [
+      "THR3_CA",
+      "THR3_CB",
+      "THR3_OG1",
+      "THR3_HG1"
+    ],
+    "sugar_hydroxyl_3": [
+      "BGLCNA4_C2",
+      "BGLCNA4_C3",
+      "BGLCNA4_O3",
+      "BGLCNA4_HO3"
+    ],
+    "sugar_hydroxyl_4": [
+      "BGLCNA4_C3",
+      "BGLCNA4_C4",
+      "BGLCNA4_O4",
+      "BGLCNA4_HO4"
+    ],
+    "sugar_hydroxyl_6": [
+      "BGLCNA4_C5",
+      "BGLCNA4_C6",
+      "BGLCNA4_O6",
+      "BGLCNA4_HO6"
+    ],
+    "ring_torsion_1": [
+      "BGLCNA4_O5",
+      "BGLCNA4_C1",
+      "BGLCNA4_C2",
+      "BGLCNA4_C3"
+    ],
+    "ring_torsion_2": [
+      "BGLCNA4_C1",
+      "BGLCNA4_C2",
+      "BGLCNA4_C3",
+      "BGLCNA4_C4"
+    ],
+    "ring_torsion_3": [
+      "BGLCNA4_C2",
+      "BGLCNA4_C3",
+      "BGLCNA4_C4",
+      "BGLCNA4_C5"
+    ],
+    "ring_torsion_4": [
+      "BGLCNA4_C3",
+      "BGLCNA4_C4",
+      "BGLCNA4_C5",
+      "BGLCNA4_O5"
+    ],
+    "ring_torsion_5": [
+      "BGLCNA4_C4",
+      "BGLCNA4_C5",
+      "BGLCNA4_O5",
+      "BGLCNA4_C1"
+    ],
+    "ring_torsion_6": [
+      "BGLCNA4_C5",
+      "BGLCNA4_O5",
+      "BGLCNA4_C1",
+      "BGLCNA4_C2"
+    ],
+    "C1_ND2_A": [
+      "BGLCNA4_C1",
+      "ASN1_ND2"
+    ],
+    "CG_ND2_A": [
+      "ASN1_CG",
+      "ASN1_ND2"
+    ],
+    "CG_ND2_C1_deg": [
+      "ASN1_CG",
+      "ASN1_ND2",
+      "BGLCNA4_C1"
+    ],
+    "CB_CG_ND2_deg": [
+      "ASN1_CB",
+      "ASN1_CG",
+      "ASN1_ND2"
+    ],
+    "ND2_C1_O5_deg": [
+      "ASN1_ND2",
+      "BGLCNA4_C1",
+      "BGLCNA4_O5"
+    ]
+  },
+  "frozen_input_sha256": {
+    "dataset_A.csv": "c40a59755f9454eca66a3d9209a96690fed99be8ddb706a2caf5765dbc849430",
+    "dataset_B_pairs.csv": "120efecc0fed6452c1ca9533695a5808f2ba701d79019e07bee07d9d3830e6ae",
+    "unique_conformers.csv": "06b088fd91abf02ed37dda991b3460f9975ab9b53460992ec643b3b7ba077a1d",
+    "conformers/A01.pdb": "8343aa79a9c00def99c03f58d796e8391cdb08e7c94a53c4491856590f6f447c",
+    "conformers/A01.xyz": "413413fd22199ecbdd4502eed60a21eabe81f7573bd9b965ce96badeb92de2d2",
+    "conformers/A02.pdb": "0a2f4180ae28a8598ce64fbbc745a04ba37296f3fc730a915c2e8825b3a2a9bd",
+    "conformers/A02.xyz": "b1895fd7e87c183ded77aa68a813577dbbe97f21eca7f3984784689196834d72",
+    "conformers/A03.pdb": "5af2997bbf2e5ba1bc2ac5f41328651252244347a3574e7a3368781cde13e837",
+    "conformers/A03.xyz": "b878b761eff6f624b265fee0f5ee92c6cd004a06d84adf1be9850c0509a52ecc",
+    "conformers/A04.pdb": "c4c535a15d8a119824a8b7a8d4a5110017a6fbd415a35e0e1461bdc846a704ff",
+    "conformers/A04.xyz": "4e493a9f1c7e915a94c54ae899192329a083310d77e697155c218ce818ca1061",
+    "conformers/A05.pdb": "8451a4c0eb44893c64ed29dbd4076a7db2541b371a9c4d4f4e6874256ab2234f",
+    "conformers/A05.xyz": "a8691dec6f687c2e2caddcc2d77652d760115fccbb1e8df4ad390d7517417115",
+    "conformers/A06.pdb": "1c0ecae4889d39bc7a84128b2c00c303d76935cddf16666138ae613d1a6c46e6",
+    "conformers/A06.xyz": "17981e6b76bd3a93b34ea79d765093734c6651ce65eb3cb4889163050f05e235",
+    "conformers/A07.pdb": "9da2a2e534554af1180e94173816e30a2b9221ba351423b4da511de7a29079a6",
+    "conformers/A07.xyz": "b4071ab8c3b65636fed7ff8ec739c6c6e4227e481917b712496ebe2321ee8b2a",
+    "conformers/A08.pdb": "cef07faefca3b42ed11a44b08fc876b04e4c3134f14f838ec7010425b7ed9148",
+    "conformers/A08.xyz": "44728a696306bc5712aa4956bb5b7fec3dbad63f372b511a6603e60736b4b94c",
+    "conformers/A09.pdb": "efaa768fa93d926756c863ce70eedbe8462701d4aff9fbc0a7e13d0ae1c5b2cb",
+    "conformers/A09.xyz": "fd0ddf6a16e8b47821ebb6fd1ec0b0eee66156bf34538698e2f916c462e74e25",
+    "conformers/A10.pdb": "3518c7fe23bb9ea59021b0639c7c762339f5fd04798e39943dbc5c7f23743e8a",
+    "conformers/A10.xyz": "a5b4b8b397a02838488869e95863def38a77f96fde5e02a3da98cc0914f84269",
+    "conformers/A11.pdb": "89c4231557dc84c9d4a7855fc918991fd1b989eb111974f1accd6524a09c621b",
+    "conformers/A11.xyz": "74e30cdbe5cdd6b9e0ea5ec4fb34987365ac619603f6467d0387c2b4cd6fbc0d",
+    "conformers/A12.pdb": "03b3b633801ab817771b4246ff2f5aea2f322566644d893cfa5e3011585040a4",
+    "conformers/A12.xyz": "db49ecf14a2afcce1980b96d9e68fddfd6b4d1f6104b3c5c51ca0c45a1b732aa",
+    "conformers/A13.pdb": "b1e093050ad3514335845916cca4b23a5e114455b1afcb2b9e11a0e620b66535",
+    "conformers/A13.xyz": "e3455f054faa1e1bf64962b3f1b53efc2929acb83f130cb226a59aca568e446a",
+    "conformers/A14.pdb": "29e9b17b08a7c7479af52ca06c690721470989e756ba350142cc2894ad94004b",
+    "conformers/A14.xyz": "cf1685ffc2f0f924f4df60f8d4d5df589a282f1d92c924c047664aab46a746a3",
+    "conformers/A15.pdb": "42347e3c0bd9188ed0785733446372731256ae7ca48de7b87a210b7b93acecd3",
+    "conformers/A15.xyz": "8644ccac4d404f8eee6b789bac297d798e74d1b0d25bcab9c43e7c9f72327694",
+    "conformers/A16.pdb": "5268719b7513031e4020b149189327c3055e2bb4897917d36fdb918bc969f8fd",
+    "conformers/A16.xyz": "9e957920bca4502e2617de8acabebb12537701f51bd9981ce6c8bd8d32a40283",
+    "conformers/A17.pdb": "5afd320c7de668e5334ca2cbfba5406b47bd588d7349cba537c87e915bbc504f",
+    "conformers/A17.xyz": "d33eec646d565a218343b4d0e3762f76f598dd994eeb6d3e1ec68e2032d0049d",
+    "conformers/A18.pdb": "acd8675082a2dc6ab4e73e53b622c8cd133ce1be60d3a97ff443093a40e80483",
+    "conformers/A18.xyz": "aa8545cf6faa5cad3bacd633ded35ba78cdcc9638c77d82ab92eb0ba21ab3951",
+    "conformers/A19.pdb": "47521f53ed6b3cb58454ac87ef3b45f584e0853420cab58a99138c65699af80f",
+    "conformers/A19.xyz": "229fc9835777cb4bd9f2fc059de8a97b55e0a871fd0c065f43daa39292a09aa9",
+    "conformers/A20.pdb": "0e7c3642c7d7065252a959547c478c225f7d68569be43c17b8c4ce69c4cd9e32",
+    "conformers/A20.xyz": "bfd6068dd0724142271e1e21015db303b7f4a6f846f3b6038c55a40394752dff",
+    "conformers/A21.pdb": "822f499dc94baf206f8d54c65fecbc7a8167e86113c6535f6f0e21cb274fb62b",
+    "conformers/A21.xyz": "fbcc44145c858f664fe7e590d73c9be974d34bedd3c144607d97fe243ab0bc7b",
+    "conformers/A22.pdb": "a6175b50b29f5ff78e4b8a0facf510dc60b5adb275728d60fb7cd58fbc45d031",
+    "conformers/A22.xyz": "23165f73ae97c504f6dd3ab78f60075c78f6978795761021683c3d662b2fc219",
+    "conformers/A23.pdb": "6a5d0f54e33a8d6261e37a8e0e52039ca88eeb4ea1cd024a2f59368154899d22",
+    "conformers/A23.xyz": "1f033333e5fafe917f46a0bd8e0f30a27842f448a08ff135f01acd294ad10d8e",
+    "conformers/A24.pdb": "2217007bad8f8a0550c29e4735d5f57ce2a1d0213a09eec451c66fef6572338f",
+    "conformers/A24.xyz": "b4059a1219c155023c0dbb93534539d094098168b89bc0adf0508295d185c65a",
+    "conformers/B01.pdb": "ab2daf33e100c8a7843846eba7ba79cea6e16ed4e41cbc8dbedf1d102440cfb3",
+    "conformers/B01.xyz": "3f368477b950ae0d71170f2935581564178447750abc3780d0d351b58e2cba17",
+    "conformers/B02.pdb": "5bea100715297b07d5d665546f3d12a14e9674f90199b624eae639b06822a234",
+    "conformers/B02.xyz": "aac45f670100890051744c4e7e49b5fe471afe324c090d20b73f018cc4383f21",
+    "conformers/B03.pdb": "12fab6bc442f20f04190cf3237385f869b12d45f10a6ae6ce5cd1b8ae27bfa0d",
+    "conformers/B03.xyz": "810b68d94d7e9e0f353a90649079363eefea78f9bba6e6d742c5665748d7de25",
+    "conformers/B04.pdb": "2a609c35bf60eee4100fde26fcd515ac9b5439ca66642bd43a18e767f836bcac",
+    "conformers/B04.xyz": "0678cdcbe0f87b301c8678c0d5eefd0a5c0459a8594ea267468bf4eef2edbaa3",
+    "conformers/B05.pdb": "81b2414b84c328202a879a2161186b08fd202f17fd0f00edafd6883d2e29b564",
+    "conformers/B05.xyz": "55b045a7247d493eca65dc5f51792bf5a6a4958624ca575e847c81d1b2b82fbe",
+    "conformers/B06.pdb": "727069a5802046acbcc363ba780a884a765c2c190dc2d3f588f15b54e4eb28ac",
+    "conformers/B06.xyz": "715d6673cd40d18efdf909ac4e3ca6d8e79fbcd862031664adb030919e230227",
+    "conformers/B07.pdb": "2b2293a879394e974c98a88a01b95b0c214821be0841151044c1317a0ea046de",
+    "conformers/B07.xyz": "f52d178853b3eb52f9dd049259bc3207cc41eaaaf048276371b4c5cb9434c057"
+  },
+  "tier_metrics": [
+    "local_torsion_max_deg",
+    "non_target_link_max_deg",
+    "backbone_torsion_RMS_difference_deg",
+    "backbone_RMSD_A"
+  ],
+  "tier_thresholds": {
+    "strict": [
+      20.0,
+      15.0,
+      15.0,
+      0.5
+    ],
+    "backbone_RMSD_0.60": [
+      20.0,
+      15.0,
+      15.0,
+      0.6
+    ],
+    "local_angles_25": [
+      25.0,
+      15.0,
+      15.0,
+      0.6
+    ],
+    "local_30_link_18_backbone_18": [
+      30.0,
+      18.0,
+      18.0,
+      0.65
+    ]
+  },
+  "ring_limits": {
+    "Q_A": 0.12,
+    "theta_deg": 15.0,
+    "ring_RMSD_A": 0.12
+  },
+  "frames": 59700,
+  "nonexcluded_core_frames": 46146,
+  "original_pairs": 9,
+  "refined_pairs": 9,
+  "new_xyz_pdb": 18,
+  "strict_pairs": 8,
+  "untouched_dataset_A_and_original_B": true
+}

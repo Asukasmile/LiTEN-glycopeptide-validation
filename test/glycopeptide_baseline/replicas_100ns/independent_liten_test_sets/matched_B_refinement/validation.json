@@ -1,0 +1,28 @@
+{
+  "original_dataset_A_unchanged": true,
+  "original_dataset_B_unchanged": true,
+  "raw_dcd_coordinates_verified": 18,
+  "pairs_verified": 9,
+  "strict_pairs": 8,
+  "relaxed_pairs": [
+    "B_chi1_03"
+  ],
+  "all_original_state_contexts_retained": true,
+  "all_original_positive_phi_episodes_retained": true,
+  "new_structures_without_A_reuse": 18,
+  "cross_replica_pairs": 3,
+  "same_replica_min_separation_ps": 1585,
+  "original_hbond_mismatch_pairs": 7,
+  "refined_hbond_mismatch_pairs": 2,
+  "strict_maxima": {
+    "local_torsion_max_deg": 16.438987731933594,
+    "non_target_link_max_deg": 13.07855224609375,
+    "backbone_torsion_RMS_difference_deg": 13.834086206686129,
+    "backbone_RMSD_A": 0.3415953029556616
+  },
+  "max_hydroxyl_torsion_difference_deg": 48.70944213867188,
+  "target_change_range_deg": [
+    86.01588439941406,
+    174.78081512451172
+  ]
+}

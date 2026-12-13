@@ -1,0 +1,11 @@
+pair_id,version,donor_acceptor,present_A,present_B
+B_phi_01,original,ALA2_N -> BGLCNA4_O6,False,True
+B_phi_02,original,BGLCNA4_N -> ALA2_O,True,False
+B_chi1_01,original,BGLCNA4_N -> ALA2_O,False,True
+B_chi1_02,original,ASN1_ND2 -> BGLCNA4_O,True,False
+B_chi1_02,original,THR3_N -> ASN1_OD1,False,True
+B_chi1_03,refined,BGLCNA4_O6 -> ASN1_O,False,True
+B_chi2_01,original,ALA2_N -> BGLCNA4_O6,False,True
+B_chi2_01,refined,ALA2_N -> BGLCNA4_O6,False,True
+B_chi2_02,original,BGLCNA4_N -> ALA2_O,False,True
+B_chi2_03,original,ASN1_N -> BGLCNA4_O5,True,False
