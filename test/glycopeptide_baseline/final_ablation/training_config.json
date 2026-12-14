@@ -1,0 +1,32 @@
+{
+  "output": "glycopeptide_baseline/final_ablation/training",
+  "relative_weight": 1.0,
+  "force_weight": 10.0,
+  "energy_weight": 0.0,
+  "save_every_epoch": true,
+  "save_steps": [
+    10,
+    100,
+    500
+  ],
+  "epochs": 5,
+  "lr": 1e-05,
+  "split": "qcell_run_01/split.json",
+  "data": "qcell_sugars.h5",
+  "smoke": false,
+  "seed": 2026,
+  "pair_seed": "2026 + zero-based epoch",
+  "batch_size": 2,
+  "optimizer": "AdamW",
+  "weight_decay": 1e-08,
+  "gradient_clip_norm": 1,
+  "steps_per_epoch": 5500,
+  "split_counts": [
+    11000,
+    1400,
+    1100
+  ],
+  "initialization": "LiTEN_SPICE.model",
+  "split_sha256": "889955920b88e606ee6a78b7a68e4461125ddaca5fca7977b36ac27d7b0b43a5",
+  "original_checkpoint_sha256": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45"
+}

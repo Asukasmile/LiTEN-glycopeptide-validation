@@ -42,6 +42,10 @@ The tripeptide benchmark also includes nine matched conformer pairs (set B). The
 
 A checkpoint ablation on 42 frozen glycopeptide geometries compares the pretrained model, E+F fine-tuning, and E+F+ΔE fine-tuning. The analysis includes a same-epoch comparison, force-magnitude and linkage diagnostics, a QCell data audit, and a SPICE retention benchmark with 729 conformers, including 120 dipeptide conformers. See the [analysis report](test/glycopeptide_baseline/replicas_100ns/finetuning_degradation/ANALYSIS_REPORT.md), [figures and tables](test/glycopeptide_baseline/replicas_100ns/finetuning_degradation/), and [reproduction scripts](test/glycopeptide_baseline/finetuning_degradation/).
 
+## Final loss and neighbor graph ablations
+
+The final experiments compare F+ΔE against existing checkpoints and test the 5 Å full graph against the archived 32-neighbor CUDA rule on 42 frozen glycopeptide geometries. The [analysis report](test/glycopeptide_baseline/final_ablation/ANALYSIS_REPORT.md) includes the early checkpoint trajectory and graph sensitivity results. Download the [complete results archive](test/glycopeptide_baseline/final_ablation/LiTEN_final_ablation_results.zip) for the tables, figures, and scripts.
+
 ## Running the fine-tuning workflow
 
 Use the Linux/CUDA environment described in [`environment.yml`](environment.yml), and download `qcell_sugars.h5` from [QCell on Zenodo](https://doi.org/10.5281/zenodo.18385612). From the repository root, run:

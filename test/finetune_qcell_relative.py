@@ -20,6 +20,9 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--output", required=True)
 parser.add_argument("--relative-weight", type=float, default=1.0)
 parser.add_argument("--force-weight", type=float, default=10.0)
+parser.add_argument("--energy-weight", type=float, default=1.0)
+parser.add_argument("--save-every-epoch", action="store_true")
+parser.add_argument("--save-steps", type=int, nargs="*", default=[])
 parser.add_argument("--epochs", type=int, default=5)
 parser.add_argument("--lr", type=float, default=1e-5)
 parser.add_argument("--split", default="qcell_run_01/split.json")
@@ -32,7 +35,8 @@ args = parser.parse_args()
 
 if (
     args.epochs < 1 or args.lr <= 0
-    or args.relative_weight < 0 or args.force_weight < 0
+    or min(args.relative_weight, args.force_weight, args.energy_weight) < 0
+    or any(step < 1 for step in args.save_steps)
 ):
     raise ValueError("请检查训练参数")
 
@@ -152,7 +156,14 @@ optimizer = torch.optim.AdamW(
 )
 
 
-def run_epoch(loader, training, max_batches=None):
+def save_checkpoint(state, name):
+    path = output / name
+    pending = path.with_suffix(".pending")
+    torch.save(state, pending)
+    pending.replace(path)
+
+
+def run_epoch(loader, training, max_batches=None, *, epoch=None):
     model.train(training)
     errors_by_group = defaultdict(list)
     force_sum = 0.0
@@ -221,7 +232,7 @@ def run_epoch(loader, training, max_batches=None):
                 ).abs()
 
                 loss = (
-                    loss_energy
+                    args.energy_weight * loss_energy
                     + args.force_weight * loss_force
                     + args.relative_weight * loss_relative
                 )
@@ -236,6 +247,13 @@ def run_epoch(loader, training, max_batches=None):
                     error_if_nonfinite=True,
                 )
                 optimizer.step()
+                global_step = (epoch - 1) * len(loader) + step
+                if global_step in args.save_steps:
+                    save_checkpoint({
+                        "model": model, "optimizer": optimizer.state_dict(),
+                        "epoch": epoch, "global_step": global_step,
+                        "energy_weight": args.energy_weight,
+                    }, f"step_{global_step:06d}.pt")
 
         for key, error in zip(
             batch.qcell_id,
@@ -276,7 +294,7 @@ best_score = float("inf")
 
 for epoch in range(1, epochs + 1):
     train_metrics = run_epoch(
-        loaders["train"], True, 5 if args.smoke else None
+        loaders["train"], True, 5 if args.smoke else None, epoch=epoch
     )
     val_metrics = run_epoch(
         loaders["val"], False, 2 if args.smoke else None
@@ -305,16 +323,20 @@ for epoch in range(1, epochs + 1):
         },
         "relative_weight": args.relative_weight,
         "force_weight": args.force_weight,
+        "energy_weight": args.energy_weight,
+        "global_step": epoch * len(loaders["train"]),
         "smoke_test_only": args.smoke,
         "chemical_identity_audit": split.get(
             "metadata", {}
         ).get("chemical_identity_audit", "unknown"),
     }
 
-    torch.save(state, output / "last.pt")
+    save_checkpoint(state, "last.pt")
+    if args.save_every_epoch:
+        save_checkpoint(state, f"epoch_{epoch:02d}.pt")
 
     if val_metrics["selection_score"] < best_score:
         best_score = val_metrics["selection_score"]
-        torch.save(state, output / "best.pt")
+        save_checkpoint(state, "best.pt")
 
 print("完成：", output.resolve())

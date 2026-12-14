@@ -1,0 +1,309 @@
+{
+  "available_checkpoints": {
+    "pretrained": {
+      "epoch": 0,
+      "file": "checkpoints/LiTEN_SPICE.model",
+      "sha256": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45",
+      "tensor_sha256": "ba4bc619aa791addb25409bde18cd2ed0fcc88cf6961cdbb47f17e8d183bb0c4"
+    },
+    "ef_best": {
+      "epoch": 4,
+      "file": "test/qcell_pair_control/best.pt",
+      "sha256": "972948fc5f09e0f3442c88ac7d93992f2f8b1ae98d59e6d59c1443f314918c3d",
+      "tensor_sha256": "aaa55dcdb97b7606f6771f100987ce214c608d1e8c023d644cd31d2f93bb87f4"
+    },
+    "ef_last": {
+      "epoch": 5,
+      "file": "test/qcell_pair_control/last.pt",
+      "sha256": "a9bfc387978eecacb0ae70ee20990cbe25e1f63a50e23540c4b029ae43b727e1",
+      "tensor_sha256": "05841703d63f54043b6d328400f3696240308a9690c12ab22952bd211806b9af"
+    },
+    "efd_best": {
+      "epoch": 5,
+      "file": "test/qcell_pair_relative/best.pt",
+      "sha256": "90ee4009a19ecdf348bd09247d46022729e7c6d95b8d9704a9f9e5e6c06374c5",
+      "tensor_sha256": "7d14240fb434c52d662fd74a8c2dd2a55fc5d253360d089ecbef3482d68d30bd"
+    },
+    "efd_last": {
+      "epoch": 5,
+      "file": "test/qcell_pair_relative/last.pt",
+      "sha256": "e9048ed61d719487c25b3378ca649e8435078fbb33b523a7ed7a63e71cec9a26",
+      "tensor_sha256": "7d14240fb434c52d662fd74a8c2dd2a55fc5d253360d089ecbef3482d68d30bd"
+    }
+  },
+  "evaluations": {
+    "fdelta_epoch_01": {
+      "run": "fdelta_epoch_01",
+      "epoch": 1,
+      "checkpoint": "epoch_01.pt",
+      "sha256": "78d6f8395757fc876b4c6fe6c0393812b14d826f92cff1f8e4f91f9466752ca1",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "qcell_A": "cuda",
+        "spice_A": "cuda",
+        "spice_supplement_A": "cuda",
+        "spice_peptide_A": "cuda"
+      },
+      "domains": [
+        "glyco",
+        "qcell",
+        "spice",
+        "spice_supplement",
+        "spice_peptide"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "fdelta_epoch_02": {
+      "run": "fdelta_epoch_02",
+      "epoch": 2,
+      "checkpoint": "epoch_02.pt",
+      "sha256": "1594e159a97b605379395ca0b2ab063f826109b704a460ea0d973f76b23930ff",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "qcell_A": "cuda",
+        "spice_A": "cuda",
+        "spice_supplement_A": "cuda",
+        "spice_peptide_A": "cuda"
+      },
+      "domains": [
+        "glyco",
+        "qcell",
+        "spice",
+        "spice_supplement",
+        "spice_peptide"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "fdelta_epoch_03": {
+      "run": "fdelta_epoch_03",
+      "epoch": 3,
+      "checkpoint": "epoch_03.pt",
+      "sha256": "4f571566de54069a6828476ec247036a69252943e76f1e99471613e3f2e378b3",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "qcell_A": "cuda",
+        "spice_A": "cuda",
+        "spice_supplement_A": "cuda",
+        "spice_peptide_A": "cuda"
+      },
+      "domains": [
+        "glyco",
+        "qcell",
+        "spice",
+        "spice_supplement",
+        "spice_peptide"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "fdelta_epoch_04": {
+      "run": "fdelta_epoch_04",
+      "epoch": 4,
+      "checkpoint": "epoch_04.pt",
+      "sha256": "9dd6c47cf7e92e11b436ed1d75550de1f972b7f1cf4394f0d15a3c4754a0428e",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "qcell_A": "cuda",
+        "spice_A": "cuda",
+        "spice_supplement_A": "cuda",
+        "spice_peptide_A": "cuda"
+      },
+      "domains": [
+        "glyco",
+        "qcell",
+        "spice",
+        "spice_supplement",
+        "spice_peptide"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "fdelta_epoch_05": {
+      "run": "fdelta_epoch_05",
+      "epoch": 5,
+      "checkpoint": "epoch_05.pt",
+      "sha256": "b974b3fc48d2de330ce555c844f4ce1c5043970f78e9aa864d96d9ca30b61807",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "qcell_A": "cuda",
+        "spice_A": "cuda",
+        "spice_supplement_A": "cuda",
+        "spice_peptide_A": "cuda"
+      },
+      "domains": [
+        "glyco",
+        "qcell",
+        "spice",
+        "spice_supplement",
+        "spice_peptide"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "fdelta_step_000010": {
+      "run": "fdelta_step_000010",
+      "epoch": 1,
+      "checkpoint": "step_000010.pt",
+      "sha256": "ce5a91e7adb38c9117d25a88573e63ae52af3630722125bef2116a17333edcde",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "reused_existing",
+        "qcell_A": "cuda",
+        "spice_A": "cuda",
+        "spice_supplement_A": "cuda",
+        "spice_peptide_A": "cuda"
+      },
+      "domains": [
+        "glyco",
+        "qcell",
+        "spice",
+        "spice_supplement",
+        "spice_peptide"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "fdelta_step_000100": {
+      "run": "fdelta_step_000100",
+      "epoch": 1,
+      "checkpoint": "step_000100.pt",
+      "sha256": "4ed5377ec2a7921865011dfd3b4eb644f234bfc6f2a94c81925cbcecdc7b6e7b",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "reused_existing",
+        "qcell_A": "cuda",
+        "spice_A": "cuda",
+        "spice_supplement_A": "cuda",
+        "spice_peptide_A": "cuda"
+      },
+      "domains": [
+        "glyco",
+        "qcell",
+        "spice",
+        "spice_supplement",
+        "spice_peptide"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "fdelta_step_000500": {
+      "run": "fdelta_step_000500",
+      "epoch": 1,
+      "checkpoint": "step_000500.pt",
+      "sha256": "e387d1e957da3672a0b76f202fc9f30f9d16b502d325e79b15a13ffa4a82edb6",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "reused_existing",
+        "qcell_A": "cuda",
+        "spice_A": "cuda",
+        "spice_supplement_A": "cuda",
+        "spice_peptide_A": "cuda"
+      },
+      "domains": [
+        "glyco",
+        "qcell",
+        "spice",
+        "spice_supplement",
+        "spice_peptide"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "graph_ef_best": {
+      "run": "graph_ef_best",
+      "epoch": 4,
+      "checkpoint": "best.pt",
+      "sha256": "972948fc5f09e0f3442c88ac7d93992f2f8b1ae98d59e6d59c1443f314918c3d",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "glyco_B": "cuda"
+      },
+      "domains": [
+        "glyco"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "graph_efd_best": {
+      "run": "graph_efd_best",
+      "epoch": 5,
+      "checkpoint": "best.pt",
+      "sha256": "90ee4009a19ecdf348bd09247d46022729e7c6d95b8d9704a9f9e5e6c06374c5",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "glyco_B": "cuda"
+      },
+      "domains": [
+        "glyco"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "graph_fdelta": {
+      "run": "graph_fdelta",
+      "epoch": 5,
+      "checkpoint": "best.pt",
+      "sha256": "3f612f6cac3b910ff6c1ea923054f85e3bb6c8b25dbbd9e49ffc5af1b6517624",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "glyco_B": "cuda"
+      },
+      "domains": [
+        "glyco"
+      ],
+      "torch_version": "2.4.0+cu118"
+    },
+    "graph_pretrained": {
+      "run": "graph_pretrained",
+      "epoch": 0,
+      "checkpoint": "LiTEN_SPICE.model",
+      "sha256": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45",
+      "graph_cap": 32,
+      "graph_loop": true,
+      "cutoff_A": 5.0,
+      "device": "cuda",
+      "evaluation_devices": {
+        "glyco_A": "cuda",
+        "glyco_B": "cuda"
+      },
+      "domains": [
+        "glyco"
+      ],
+      "torch_version": "2.4.0+cu118"
+    }
+  },
+  "selection_policy": "QCell validation centered E MAE + 10 \u00d7 F MAE"
+}
