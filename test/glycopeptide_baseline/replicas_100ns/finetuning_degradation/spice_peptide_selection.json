@@ -1,0 +1,16 @@
+{
+  "seed": 20261214,
+  "target": 120,
+  "n_records": 120,
+  "n_official_dipeptides": 120,
+  "n_curated": 0,
+  "n_amide_available_curated": null,
+  "n_non_amide_available_curated": null,
+  "official_dataset": "https://zenodo.org/records/8222043/files/SPICE-1.1.4.hdf5?download=1",
+  "curated_dataset": "https://zenodo.org/records/15461060",
+  "official_range_error": null,
+  "official_http_requests": 76,
+  "pretraining_overlap": "unknown",
+  "label": "SPICE retention benchmark",
+  "sample_SHA256": "c90100c538e0e66e8ef863033ee2ff502f4038ebdaa901d2924711567d5657fb"
+}

@@ -1,0 +1,4 @@
+left,right,shared_isomeric_smiles,right_records_with_shared_isomeric_smiles,shared_connectivity_smiles,right_records_with_shared_connectivity_smiles,shared_raw_xyz_hash,right_records_with_shared_raw_xyz_hash,shared_rigid_distance_hash,right_records_with_shared_rigid_distance_hash
+train,val,0,0,6,1100,0,0,0,0
+train,test,0,0,7,1000,0,0,0,0
+val,test,0,0,3,400,0,0,0,0

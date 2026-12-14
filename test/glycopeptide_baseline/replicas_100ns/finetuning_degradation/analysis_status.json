@@ -1,0 +1,82 @@
+{
+  "complete": true,
+  "checkpoint_results": {
+    "pretrained": {
+      "glyco": true,
+      "qcell": true,
+      "spice": true,
+      "spice_supplement": true,
+      "spice_peptide": true
+    },
+    "ef_best": {
+      "glyco": true,
+      "qcell": true,
+      "spice": true,
+      "spice_supplement": true,
+      "spice_peptide": true
+    },
+    "ef_last": {
+      "glyco": true,
+      "qcell": true,
+      "spice": true,
+      "spice_supplement": true,
+      "spice_peptide": true
+    },
+    "efd_best": {
+      "glyco": true,
+      "qcell": true,
+      "spice": true,
+      "spice_supplement": true,
+      "spice_peptide": true
+    }
+  },
+  "archive_reproduction": [
+    {
+      "run": "pretrained",
+      "max_energy_difference": 0.0,
+      "max_force_component_difference": 8.606192693605408e-06
+    },
+    {
+      "run": "efd_best",
+      "max_energy_difference": 0.0,
+      "max_force_component_difference": 1.1908302290919437e-05
+    }
+  ],
+  "training_config_differences": {
+    "output": [
+      "qcell_pair_control",
+      "qcell_pair_relative"
+    ],
+    "relative_weight": [
+      0.0,
+      1.0
+    ]
+  },
+  "spice_pretraining_overlap": "unknown",
+  "n_spice": 729,
+  "spice_sample_target_met": true,
+  "spice_official_dipeptides": true,
+  "figures": [
+    "01_reference_force_distributions.pdf",
+    "01_reference_force_distributions.png",
+    "01_reference_force_distributions.svg",
+    "02_force_magnitude_bins.pdf",
+    "02_force_magnitude_bins.png",
+    "02_force_magnitude_bins.svg",
+    "03_element_region_and_linkage_atoms.pdf",
+    "03_element_region_and_linkage_atoms.png",
+    "03_element_region_and_linkage_atoms.svg",
+    "04_local_deformation.pdf",
+    "04_local_deformation.png",
+    "04_local_deformation.svg",
+    "05_frozen_glycopeptide_ablation.pdf",
+    "05_frozen_glycopeptide_ablation.png",
+    "05_frozen_glycopeptide_ablation.svg",
+    "06_epoch_validation.pdf",
+    "06_epoch_validation.png",
+    "06_epoch_validation.svg",
+    "07_spice_retention.pdf",
+    "07_spice_retention.png",
+    "07_spice_retention.svg"
+  ]
+}

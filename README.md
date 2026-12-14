@@ -38,6 +38,10 @@ The tripeptide benchmark also includes nine matched conformer pairs (set B). The
 | [`test/asn_bglcna_followup/`](test/asn_bglcna_followup/) | Linkage scans and follow-up quantum calculations |
 | [`model/`](model/), [`LITCalculator/`](LITCalculator/), [`checkpoints/`](checkpoints/) | LiTEN-FF model code, ASE interface, and upstream checkpoints |
 
+## QCell fine-tuning degradation analysis
+
+A checkpoint ablation on 42 frozen glycopeptide geometries compares the pretrained model, E+F fine-tuning, and E+F+ΔE fine-tuning. The analysis includes a same-epoch comparison, force-magnitude and linkage diagnostics, a QCell data audit, and a SPICE retention benchmark with 729 conformers, including 120 dipeptide conformers. See the [analysis report](test/glycopeptide_baseline/replicas_100ns/finetuning_degradation/ANALYSIS_REPORT.md), [figures and tables](test/glycopeptide_baseline/replicas_100ns/finetuning_degradation/), and [reproduction scripts](test/glycopeptide_baseline/finetuning_degradation/).
+
 ## Running the fine-tuning workflow
 
 Use the Linux/CUDA environment described in [`environment.yml`](environment.yml), and download `qcell_sugars.h5` from [QCell on Zenodo](https://doi.org/10.5281/zenodo.18385612). From the repository root, run:

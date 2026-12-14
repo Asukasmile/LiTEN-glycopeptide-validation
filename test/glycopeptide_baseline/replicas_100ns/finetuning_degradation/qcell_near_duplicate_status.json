@@ -1,0 +1,8 @@
+{
+  "heavy_rmsd_threshold_A": 0.05,
+  "candidates": 11537,
+  "n_matches": 702,
+  "n_cross_split": 0,
+  "n_within_split": 702,
+  "method": "Sorted pair-distance lower bound, exact connectivity match, symmetry-aware heavy RMSD"
+}

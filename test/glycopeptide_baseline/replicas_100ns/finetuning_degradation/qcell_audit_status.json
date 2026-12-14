@@ -1,0 +1,10 @@
+{
+  "n_records": 13500,
+  "rdkit_version": "2024.09.6",
+  "recomputed_graphs": 13500,
+  "agrees_with_archived_labels": 13500,
+  "max_abs_formation_relation_eV": 0.0,
+  "qcell_archive_source": "qcell_sugars.h5",
+  "spice_reference_source": "spice_energy.npy",
+  "check": "formation = total - sum(QCell isolated atom energies)"
+}

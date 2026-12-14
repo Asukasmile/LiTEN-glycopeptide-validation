@@ -1,0 +1,13 @@
+{
+  "run": "ef_best",
+  "domain": "glyco",
+  "n_conformers": 42,
+  "epoch": 4,
+  "checkpoint_sha256": "972948fc5f09e0f3442c88ac7d93992f2f8b1ae98d59e6d59c1443f314918c3d",
+  "files": {
+    "glyco_ef_best_energies.csv": "fef48dd63e598ae891fb023675e34a7872fb1e4939804b91f4596e6a53bd34d5",
+    "glyco_ef_best_forces.csv": "f864f01e2d9961b06b6db53ffe50e9a461a2396efdd3fc20316a671cb7db1d46",
+    "glyco_ef_best_finite_difference.csv": "9db76a54eb8435501a2a8e99bfbff98381186eccaf17fa726f7c6682f0da29cc"
+  },
+  "batch_size": 1
+}

@@ -1,0 +1,13 @@
+{
+  "run": "pretrained",
+  "domain": "glyco",
+  "n_conformers": 42,
+  "epoch": 0,
+  "checkpoint_sha256": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45",
+  "files": {
+    "glyco_pretrained_energies.csv": "d382efe5b795e3190b61e068722b5a1cea70a0a8f97947f2be1211b4ff857edf",
+    "glyco_pretrained_forces.csv": "a27b6b80ed08ffc2e3c0b3e8d79db6ce7e1937706aa2770cd2668d1d892ba370",
+    "glyco_pretrained_finite_difference.csv": "2b75058852ef0c79f20c8c3b233222d755f1e3d777372858825c32b356e2cfbc"
+  },
+  "batch_size": 1
+}

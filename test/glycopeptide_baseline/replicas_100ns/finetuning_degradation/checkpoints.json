@@ -1,0 +1,57 @@
+{
+  "settings": {
+    "cutoff_A": 5.0,
+    "dtype": "torch.float32",
+    "model": "LiTEN",
+    "internal_cosine_cutoffs_A": {
+      "radial_fn.cutoff_fn": 5.0,
+      "Interaction.0.cutoff": 5.0,
+      "Interaction.1.cutoff": 5.0,
+      "Interaction.2.cutoff": 5.0,
+      "Interaction.3.cutoff": 5.0,
+      "Interaction.4.cutoff": 5.0,
+      "Interaction.5.cutoff": 5.0
+    },
+    "checkpoint_neighbor_cap": 32,
+    "checkpoint_self_edges": true,
+    "applied_neighbor_cap": null,
+    "self_edges": true,
+    "edge_rule": "all ordered pairs with distance < cutoff",
+    "extra_cutoff_taper": false,
+    "periodic": false,
+    "device": "cpu"
+  },
+  "torch_version": "2.4.0+cu118",
+  "models": {
+    "pretrained": {
+      "epoch": 0,
+      "file": "checkpoints/LiTEN_SPICE.model",
+      "sha256": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45",
+      "tensor_sha256": "ba4bc619aa791addb25409bde18cd2ed0fcc88cf6961cdbb47f17e8d183bb0c4"
+    },
+    "ef_best": {
+      "epoch": 4,
+      "file": "test/qcell_pair_control/best.pt",
+      "sha256": "972948fc5f09e0f3442c88ac7d93992f2f8b1ae98d59e6d59c1443f314918c3d",
+      "tensor_sha256": "aaa55dcdb97b7606f6771f100987ce214c608d1e8c023d644cd31d2f93bb87f4"
+    },
+    "ef_last": {
+      "epoch": 5,
+      "file": "test/qcell_pair_control/last.pt",
+      "sha256": "a9bfc387978eecacb0ae70ee20990cbe25e1f63a50e23540c4b029ae43b727e1",
+      "tensor_sha256": "05841703d63f54043b6d328400f3696240308a9690c12ab22952bd211806b9af"
+    },
+    "efd_best": {
+      "epoch": 5,
+      "file": "test/qcell_pair_relative/best.pt",
+      "sha256": "90ee4009a19ecdf348bd09247d46022729e7c6d95b8d9704a9f9e5e6c06374c5",
+      "tensor_sha256": "7d14240fb434c52d662fd74a8c2dd2a55fc5d253360d089ecbef3482d68d30bd"
+    },
+    "efd_last": {
+      "epoch": 5,
+      "file": "test/qcell_pair_relative/last.pt",
+      "sha256": "e9048ed61d719487c25b3378ca649e8435078fbb33b523a7ed7a63e71cec9a26",
+      "tensor_sha256": "7d14240fb434c52d662fd74a8c2dd2a55fc5d253360d089ecbef3482d68d30bd"
+    }
+  }
+}

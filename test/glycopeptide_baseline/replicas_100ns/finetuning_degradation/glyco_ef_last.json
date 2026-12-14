@@ -1,0 +1,12 @@
+{
+  "run": "ef_last",
+  "domain": "glyco",
+  "n_conformers": 42,
+  "epoch": 5,
+  "checkpoint_sha256": "a9bfc387978eecacb0ae70ee20990cbe25e1f63a50e23540c4b029ae43b727e1",
+  "files": {
+    "glyco_ef_last_energies.csv": "d4b73d20e61e08780ff7affeb9cfad3937892f81c5e380bc575ad284cab60536",
+    "glyco_ef_last_forces.csv": "edff658967f40b6d4a02a14f8a7380d0128c58487fa94bbb42afdeabc57bc23f"
+  },
+  "batch_size": 1
+}
