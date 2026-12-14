@@ -1,0 +1,9 @@
+history_group,model,n_pairs,gap_mae_kcal_mol,n_ordering_correct
+chi1_initial_and_low_energy,pretrained,8,1.0585507911346435,8
+chi1_initial_and_low_energy,qcell_finetuned,8,2.942310938167961,5
+chi2_controlled_backbone,pretrained,2,0.12317879130114125,2
+chi2_controlled_backbone,qcell_finetuned,2,0.46309252309740545,2
+chi2_water_snapshots,pretrained,2,2.2860066480783345,2
+chi2_water_snapshots,qcell_finetuned,2,7.962523436653955,2
+phi_negative_basin,pretrained,4,1.1521216004849528,3
+phi_negative_basin,qcell_finetuned,4,6.150374701348656,3

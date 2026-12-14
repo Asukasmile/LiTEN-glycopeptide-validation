@@ -1,0 +1,12 @@
+{
+  "A": {
+    "n_conformers": 24,
+    "minimum_RMSD_to_older_diagnostics_A": 0.8386045219513627
+  },
+  "B": {
+    "n_conformers": 18,
+    "minimum_RMSD_to_older_diagnostics_A": 0.8278269661065495
+  },
+  "original_B_only_exact_coordinate_overlap": 0,
+  "unique_exact_coordinates": 42
+}

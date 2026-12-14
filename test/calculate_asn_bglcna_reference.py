@@ -47,7 +47,7 @@ def read_frames(path):
     return frames
 
 
-def pbe0_scf(label, atoms, basis, threads, memory_mb):
+def pbe0_scf(label, atoms, basis, threads, memory_mb, *, scf_retry=0):
     lib.num_threads(threads)
     print(f"Calculating {label}", flush=True)
     mol = gto.M(atom=atoms, unit="Angstrom", charge=0, spin=0, basis=basis,
@@ -55,7 +55,16 @@ def pbe0_scf(label, atoms, basis, threads, memory_mb):
     ks = dft.RKS(mol, xc="pbe0").density_fit()
     ks.conv_tol = 1e-9
     ks.grids.level = 3
+    if scf_retry:
+        ks.max_cycle = 120
+    if scf_retry >= 2:
+        ks.damp = .25
+        ks.level_shift = .25
     pbe0 = ks.kernel()
+    if ks.converged and scf_retry >= 2:
+        ks.damp = 0.
+        ks.level_shift = 0.
+        pbe0 = ks.kernel(dm0=ks.make_rdm1())
     if not ks.converged or not math.isfinite(pbe0):
         raise RuntimeError(f"PBE0 SCF failed to converge for {label}")
     return ks
@@ -67,8 +76,10 @@ def dispersion_correction(mol, with_gradient=False):
     return dispersion.get_dispersion(damping, grad=with_gradient)
 
 
-def single_point(label, atoms, basis, threads, memory_mb, with_forces=False):
-    ks = pbe0_scf(label, atoms, basis, threads, memory_mb)
+def single_point(label, atoms, basis, threads, memory_mb, with_forces=False, *, scf_retry=0, scf_observer=None):
+    ks = pbe0_scf(label, atoms, basis, threads, memory_mb, scf_retry=scf_retry)
+    if scf_observer is not None:
+        scf_observer(ks)
     pbe0 = float(ks.e_tot)
     dispersion = dispersion_correction(ks.mol, with_gradient=with_forces)
     d3 = float(dispersion["energy"])

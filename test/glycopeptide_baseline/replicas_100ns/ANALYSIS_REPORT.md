@@ -84,3 +84,7 @@ The current replica disagreement and lack of repeated φ exchange across all rep
 - Angle probabilities use periodic bins. Φ core crossings skip intermediate frames. Rotamer cores sit within 30° of −60°, +60° or 180°. Cluster transitions require a 25 ps observed dwell.
 - Atomic RMSF is calculated after backbone alignment. Hydrogen bonds require donor–acceptor distance ≤3.5 Å and D–H···A angle ≥150°. The hydration observables count water oxygens by minimum-image distance under periodic boundary conditions.
 - Methods references for [ring puckering](https://pubs.acs.org/jacsat/article/97/6/1354/547621/General-definition-of-ring-puckering-coordinates) and [correlated trajectory statistics](https://pmc.ncbi.nlm.nih.gov/articles/PMC6286151/).
+
+## Independent DFT transferability benchmark
+
+The downstream benchmark uses the frozen 24 Dataset A conformers and the 18 endpoints of the refined Dataset B. The reference is fixed-coordinate gas-phase PBE0-D3(BJ)/def2-TZVP with analytic forces. See the [experiment record](dft_benchmark/EXPERIMENT_LOG.md) and [analysis report](dft_benchmark/ANALYSIS_REPORT.md).

@@ -1,0 +1,18 @@
+{
+  "pyscf_version": "2.9.0",
+  "dftd3_version": "1.7.0",
+  "atom_count": 77,
+  "electrons": 300,
+  "orbital_AOs": 1437,
+  "default_DF_auxiliary_AOs": 3643,
+  "default_DF_auxiliary_basis": {
+    "H": "def2-tzvp-jkfit",
+    "N": "def2-tzvp-jkfit",
+    "C": "def2-tzvp-jkfit",
+    "O": "def2-tzvp-jkfit"
+  },
+  "xc": "pbe0",
+  "scf_default_max_cycle": 50,
+  "charge": 0,
+  "spin": 0
+}

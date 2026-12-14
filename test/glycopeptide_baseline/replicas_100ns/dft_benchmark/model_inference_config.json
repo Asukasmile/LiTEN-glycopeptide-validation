@@ -1,0 +1,27 @@
+{
+  "cutoff_A": 5.0,
+  "dtype": "torch.float32",
+  "model": "LiTEN",
+  "internal_cosine_cutoffs_A": {
+    "radial_fn.cutoff_fn": 5.0,
+    "Interaction.0.cutoff": 5.0,
+    "Interaction.1.cutoff": 5.0,
+    "Interaction.2.cutoff": 5.0,
+    "Interaction.3.cutoff": 5.0,
+    "Interaction.4.cutoff": 5.0,
+    "Interaction.5.cutoff": 5.0
+  },
+  "checkpoint_neighbor_cap": 32,
+  "checkpoint_self_edges": true,
+  "applied_neighbor_cap": null,
+  "self_edges": true,
+  "edge_rule": "all ordered pairs with distance < cutoff",
+  "extra_cutoff_taper": false,
+  "periodic": false,
+  "device": "cpu",
+  "threads": 1,
+  "deterministic_pytorch": true,
+  "torch_version": "2.4.0+cu118",
+  "energies_sha256": "b8d5849d2b2251a44b20f06e1b7162d2ebc386101a4c64a66c8e66bca0af2cde",
+  "forces_sha256": "b15a985108698e38b706f158e95d2918612424258b8fb96e3d1bcd4b23079798"
+}

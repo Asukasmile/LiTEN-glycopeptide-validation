@@ -1,0 +1,8 @@
+{
+  "validated_at_utc": "2026-12-13T17:01:39+00:00",
+  "conformers": [
+    "A01",
+    "BR15"
+  ],
+  "checks": "SCF, finite analytic PBE0 plus D3 forces, net force"
+}

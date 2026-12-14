@@ -1,0 +1,55 @@
+{
+  "frozen_at_utc": "2026-12-13T16:20:33+00:00",
+  "manifest_sha256": "1076d0f8f345811ccd8018bde510116714ccf9ff1bc12c93cfad00952cb36d3b",
+  "pairs_sha256": "d5a78317472a9af874ab2f6e13ea97848dbab84707ba618d3a0317b5bd7afd50",
+  "atom_order_sha256": "123edbc4ce6ae60fa94e3be1021fa47e148db74ef283f174bd31ecf605b9e1f6",
+  "source_sha256": {
+    "glycopeptide_baseline/replicas_100ns/independent_liten_test_sets/dataset_A.csv": "c40a59755f9454eca66a3d9209a96690fed99be8ddb706a2caf5765dbc849430",
+    "glycopeptide_baseline/replicas_100ns/independent_liten_test_sets/matched_B_refinement/refined_conformer_manifest.csv": "91dca745efc7548d2d459f98309bf2c4e11c9f9c54322277d57dde73c513ca15",
+    "glycopeptide_baseline/replicas_100ns/independent_liten_test_sets/matched_B_refinement/dataset_B_refined_pairs.csv": "d5a78317472a9af874ab2f6e13ea97848dbab84707ba618d3a0317b5bd7afd50",
+    "glycopeptide_baseline/system/solute.pdb": "4cbbe922c8b93bcbac778f3446a0177ab70be727651952eaed3147952fd0657f",
+    "glycopeptide_baseline/system/solute.psf": "bb713337474fdc9c56ae4a3f6e299a2eed89848ebaf1a511442a2bd0376ab936"
+  },
+  "molecule": {
+    "name": "Ac-Asn(\u03b2GlcNAc)-Ala-Thr-NHMe",
+    "atoms": 77,
+    "charge": 0,
+    "multiplicity": 1,
+    "coordinate_unit": "angstrom",
+    "environment": "gas phase",
+    "optimization": false
+  },
+  "dft": {
+    "method": "PBE0-D3(BJ)/def2-TZVP",
+    "density_fitting": true,
+    "auxiliary_basis": "PySCF's default J/K fit",
+    "grid_level": 3,
+    "scf_conv_tol_hartree": 1e-09,
+    "atm": false,
+    "analytical_forces": true,
+    "grid_response": true,
+    "auxbasis_response": true,
+    "force_unit": "kcal/mol/angstrom",
+    "recovery": [
+      "default SCF",
+      "120 SCF cycles",
+      "damped and level-shifted SCF, then reconverge without damping/shift"
+    ],
+    "pilots": [
+      "A01",
+      "BR15"
+    ]
+  },
+  "models": {
+    "pretrained": {
+      "checkpoint": "checkpoints/LiTEN_SPICE.model",
+      "sha256": "8f0992083c964c2ac5bcf1ddebcdec567f9e7e5f18b2dddcbc5d195023f6ff45"
+    },
+    "qcell_finetuned": {
+      "checkpoint": "test/qcell_pair_relative/best.pt",
+      "sha256": "90ee4009a19ecdf348bd09247d46022729e7c6d95b8d9704a9f9e5e6c06374c5"
+    }
+  },
+  "energy_unit": "kcal/mol",
+  "torsional_torque_unit": "kcal/mol/rad"
+}
